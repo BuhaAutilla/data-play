@@ -45,13 +45,13 @@ h1 em{color:var(--red);font-weight:bold;letter-spacing:-.06em}
 .punch{margin-top:14px;font-weight:bold}
 .poster{position:relative;aspect-ratio:1.19;isolation:isolate;max-width:475px;width:100%;justify-self:center;container-type:inline-size}
 .poster:before{content:'';position:absolute;width:77%;aspect-ratio:1;top:4%;left:11.5%;border:1px solid #beb59f;border-radius:50%;background:repeating-linear-gradient(124deg,#d4cdbd 0 1px,transparent 1px 6px);z-index:-1}
-.ticket{position:absolute;display:flex;align-items:center;justify-content:space-between;line-height:1;width:77%;aspect-ratio:3.05;left:9%;background:#ecb64f;box-shadow:0 1.4cqw 0 rgba(43,27,8,.18);padding:1.8cqw;border:0.4cqw solid #23231f;outline:1px solid currentColor;outline-offset:-1.34cqw}
-.ticket.a{transform:rotate(-13deg);top:8%;left:3%}
-.ticket.b{transform:rotate(1deg);top:33%;left:17%;background:#14645f;color:#fffae9}
-.ticket.c{transform:rotate(-6deg);top:61%;left:8%;background:#db4724;color:#fff8e6}
-.ticket b{font:900 19cqw/.9 var(--serif);letter-spacing:-1cqw;padding:0 3cqw 1cqw 1.5cqw;min-width:22cqw;text-align:center}
-.ticket>div{display:flex;flex-direction:column;gap:1.6cqw;border-inline:0.33cqw dashed currentColor;padding:2.15cqw 3cqw;flex:1}
-.ticket small{font:700 2.3cqw/1.05 var(--mono);white-space:nowrap}
+.ticket{position:absolute;display:grid;grid-template-columns:23cqw minmax(0,1fr) 10cqw;align-items:center;white-space:nowrap;line-height:1;width:77%;aspect-ratio:3.05;left:9%;background:#ecb64f;box-shadow:0 1.4cqw 0 rgba(43,27,8,.18);padding:1.8cqw;border:0.4cqw solid #23231f;outline:1px solid currentColor;outline-offset:-1.34cqw}
+.ticket.a{transform:rotate(-13deg);top:4.5%;left:3%}
+.ticket.b{transform:rotate(1deg);top:34%;left:17%;background:#14645f;color:#fffae9}
+.ticket.c{transform:rotate(-6deg);top:64%;left:8%;background:#db4724;color:#fff8e6}
+.ticket b{font:900 17.7cqw/.95 var(--serif);letter-spacing:-.9cqw;padding:0 2cqw 1cqw 0;text-align:center;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.ticket>div{display:flex;flex-direction:column;gap:1.6cqw;border-inline:0.33cqw dashed currentColor;padding:2.15cqw 2.5cqw;min-width:0}
+.ticket small{font:700 2.12cqw/1.05 var(--mono);white-space:nowrap}
 .ticket strong{font:bold 6.2cqw/1 Arial,sans-serif;letter-spacing:-.28cqw;white-space:nowrap}
 .ticket>span{width:6cqw;margin:0 2cqw;height:17cqw;background:repeating-linear-gradient(0deg,currentColor 0 .53cqw,transparent .53cqw .82cqw,currentColor .82cqw 1.7cqw,transparent 1.7cqw 2.47cqw,currentColor 2.47cqw 2.71cqw,transparent 2.71cqw 3.32cqw)}
 .rule{gap:14px;border-top:1px solid;padding:14px 0 0;margin-bottom:30px}
@@ -146,8 +146,8 @@ footer{border-top:3px double var(--ink);padding:21px 0 37px;gap:12px}
   .hero{gap:2%}.key{font-size:12px}.chooser{gap:6px}.chooser button{font-size:13px;padding:10px}
 }
 @media(max-width:760px){
-  .wrap{width:89%}.hero,.row,.dark .row{grid-template-columns:1fr;gap:25px}
-  .hero{padding:33px 0 35px;gap:17px}.poster{width:80%;max-width:320px}
+  .wrap{width:89%}.hero,.row,.dark .row{grid-template-columns:minmax(0,1fr);gap:25px}
+  .hero{padding:33px 0 35px;gap:25px}.poster{width:80%;max-width:320px}
   .mast{flex-wrap:wrap;gap:14px;padding-block:19px 15px}.brand{font-size:24px}
   nav{font-size:13px;gap:18px}
   h1{font-size:clamp(48px,13.55vw,83px);margin:17px 0 20px}
