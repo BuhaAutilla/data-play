@@ -251,7 +251,7 @@ html:not(.zombie) .infected,.zombie .regular,[hidden]{display:none!important}
 .walker{--dir:1;--tilt:1;--beat:2s;--lag:0s;position:absolute;pointer-events:auto;outline-offset:0;aspect-ratio:164/240;display:block;isolation:isolate;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .walker:focus-visible{outline:2px dashed var(--acid);border-radius:20%}
 .w0{width:17.6%;left:13.8%;bottom:3.4%;--beat:2.2s;--lag:-.4s;z-index:1}
-.w1{width:13.6%;left:27.1%;bottom:13%;--beat:1.9s;--lag:-1.5s}
+.w1{width:13.8%;left:28.7%;bottom:4.8%;--beat:1.9s;--lag:-1.5s}
 .w2{width:16.2%;left:55.5%;bottom:3%;--dir:-1;--beat:2.35s;--lag:-1.2s;z-index:1}
 .w3{width:12.6%;left:72%;bottom:14%;--dir:-1;--beat:1.67s;--lag:-.85s}
 .w4{width:19.2%;left:80%;bottom:2.6%;--dir:-1;--beat:2.8s;--lag:-2s;z-index:1}
@@ -290,7 +290,7 @@ html:not(.zombie) .infected,.zombie .regular,[hidden]{display:none!important}
 @media(max-width:870px){.head nav{gap:7px}.zombie .facts{font-size:11px}.drop{font-size:14px;min-width:45px;min-height:32px;padding:2px 6px;gap:3px}.drop svg{width:14px;height:22px}.tally{font-size:18px;gap:6px}#zbar{gap:12px}#zreport,#zall{font-size:14px}#zbonus{padding:7px 10px}.ztools{gap:4px}}
 @media(max-width:720px){
  #hunt{width:101%;right:-1%}
- .w0{width:20%;left:1.5%;bottom:2%}.w1{width:16%;left:18%;bottom:12%}
+ .w0{width:20%;left:1.5%;bottom:2%}.w1{width:16%;left:19.4%;bottom:4%}
  .w2{left:55.8%;width:16%}.w3{left:70.5%;width:14%}
  .zombie .facts{font-size:clamp(11px,3.1vw,16px)}
  #zbar{display:grid;grid-template-columns:1fr auto auto auto;gap:6px 13px;padding-bottom:13px;margin-bottom:15px}
@@ -316,9 +316,24 @@ html:not(.zombie) .infected,.zombie .regular,[hidden]{display:none!important}
  .head .brand{font-size:18px;gap:5px}.headtools{gap:10px}.head .brand i{gap:2px}
  .drop{min-width:0;font-size:12px;padding:1px 4px;gap:3px}.drop svg{width:12px;height:19px}
 }
+#timeofday,.eyebrow,.issue,.facts{white-space:nowrap}
+@media(max-width:399px){
+ .head .brand i{display:none}.headtools{gap:8px}.head{column-gap:5px}
+ .eyebrow{gap:7px;letter-spacing:.5px}.eyebrow i{width:18px}
+ .timeinfo{gap:9px}.clockcaption>span{font-size:12px}
+ .tally{font-size:16px;gap:5px}.ztools{gap:4px}.ztools button{width:36px;height:38px}#zbar{gap:7px}
+}
 @media(max-width:369px){
- .head .brand{font-size:17px}.head .brand i{display:none}.headtools{gap:7px}#ztoggle{font-size:12px}.tally svg{display:none}
- .ztools button{width:33px;height:36px}.ztools{gap:4px}.zombie .facts{font-size:10px}#zbar{gap:6px}
+ .head .brand{font-size:17px}.headtools{gap:7px}#ztoggle{font-size:12px}.tally svg{display:none}
+ .ztools button{width:33px;height:36px}.zombie .facts{font-size:10px}#zbar{gap:6px}
+ #timeofday{font-size:36px}.clockcaption>span{font-size:11px}
+}
+@media(max-width:345px){
+ #ztoggle svg{display:none}.head{width:92%}.head .brand{font-size:16px}.head nav{gap:3px}
+ .eyebrow,.issue{font-size:10px}.eyebrow i{width:13px}
+ .zombie .facts,.facts{gap:4px;font-size:10px}.facts i{font-size:14px}
+ #zbar{gap:5px}#zall,#zbonus{font-size:12px}#zbonus{padding:6px}
+ #zreport{font-size:14px}.clockcaption{gap:2px}.timeinfo{gap:6px}#timeofday{font-size:33px}
 }
 </style>
 </head>
@@ -410,7 +425,7 @@ html:not(.zombie) .infected,.zombie .regular,[hidden]{display:none!important}
 <div class="cabinet"><div id="filmList" role="group" aria-label="Выберите фильм для разбора"></div><div id="clue" aria-live="polite"></div></div>
 <button id="zback">
  <svg aria-hidden="true" viewBox="0 0 86 60"><use href="#sole" width="34" height="50" transform="translate(6 7) rotate(-16 14 25)"/><use href="#zface" x="34" y="4" width="49" height="49" transform="rotate(12 58 28)"/></svg>
- <span><b>Ноги и зомби</b><span class="regular">В мотель заселились пятеро. Выселять будешь?</span><span class="infected">У мотеля ещё остались дела.</span></span>
+ <span><b>Ноги и зомби</b><span class="regular">В мотель заселились пятеро. Выселять будешь?</span><span class="infected" id="zreminder">У мотеля ещё остались дела.</span></span>
  <strong><span class="regular">Включить зомби-мод ↑</span><span class="infected">К мотелю ↑</span></strong>
 </button>
 </section>
@@ -813,6 +828,7 @@ function renderHunt(){
  const total=hunt.hit.size;
  $('zscore').textContent=total+' / 5';
  $('zbonus').hidden=total!==5;
+ $('zreminder').textContent=total===5?'Мотель свободен. Бонусный сеанс открыт.':'У мотеля ещё остались дела.';
  $('resetz').disabled=!total;
  $('hunt').querySelectorAll('[data-kick]').forEach((b,i)=>{
   const done=hunt.hit.has(i);
