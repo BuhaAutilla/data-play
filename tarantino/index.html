@@ -191,6 +191,135 @@ footer{font-size:14px}footer a:last-child{white-space:nowrap}
 @media(max-width:980px) and (min-width:721px){.mode button{padding-inline:10px;font-size:14px}.timebar{gap:14px}.cue{padding-left:14px}.cue b{font-size:15px}.cue span{font-size:13px}.mode .icon{display:none}#timeofday{font-size:40px}.clockcaption>span{font-size:12px}}
 @media(max-width:720px){.titles{order:-1}#view{margin-top:0}.timebar{gap:13px}.cue{order:3;border:0;padding:0;min-height:42px}.cue b{font-size:16px}.cue span{font-size:13px}.tip{margin-top:4px}.objectart button{display:block;position:absolute;top:calc(50% - 22px);width:34px;height:44px;left:3px;text-align:center;font-size:26px}.objectart button+button{right:3px;left:auto}.objectart button:hover{color:var(--hot)}.objectart svg{width:66%}.warn{display:inline-block;margin-top:8px;font-size:10px}.pairhead{gap:12px}#axis{margin-top:4px}.barsrow b{font-size:12px}}
 @media(max-width:355px){.chart figcaption,.barsrow{grid-template-columns:1fr 34% 1fr}.barsrow b{font-size:11px}}
+/* The second bill */
+:root{--acid:#d5fb59}
+html:not(.zombie) .infected,.zombie .regular,[hidden]{display:none!important}
+.headtools,#ztoggle,#zbar,.ztools,.tally,#zback{display:flex;align-items:center}
+.headtools{gap:clamp(12px,2vw,36px)}
+#ztoggle{min-height:40px;gap:7px;color:var(--acid);font-size:14px;font-weight:700;white-space:nowrap}
+#ztoggle svg{width:24px;height:25px;transform:rotate(-10deg)}
+#ztoggle i{position:relative;width:32px;height:18px;border:1px solid #878585;border-radius:20px;display:block;margin-left:1px}
+#ztoggle i:after{content:'';position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#d5d1ca;transition:transform .2s}
+#ztoggle[aria-checked=true] i{background:var(--acid);border-color:var(--acid)}
+#ztoggle[aria-checked=true] i:after{transform:translateX(14px);background:var(--ink)}
+#ztoggle:hover{color:white}
+.zombie{--yellow:var(--acid);--ink:#18131e;--hot:#a52141;--paper:#f5f1dd;--line:#c9c3ac}
+.zombie .issue{border-color:#151220;background:#151220;color:var(--acid)}
+.zombie .compare{--day:var(--acid);--nt:#ff887b;background:#21192a}
+.zombie .head .cakebtn{color:#ffce70}
+.zombie .q[aria-pressed=true]{background:#e2f399}
+.zombie .scale{background:linear-gradient(90deg,#9b578f,#fd4569 19%,#ff9437 25%,#d4f95a 38%,#dcfa5e 65%,#ff9238 74%,#f02f5c 79%,#80427c)}
+.zombie .objectart{background:repeating-linear-gradient(112deg,#0000 0 4px,#00000008 4px 5px),#d5ef73}
+.zombie .sky:after{opacity:.8}
+.zombie .sky:before{content:'';position:absolute;inset:0;pointer-events:none;z-index:2;background:repeating-linear-gradient(10deg,transparent 0 57px,#e7e9ce22 58px,transparent 59px 177px),repeating-linear-gradient(91deg,transparent 0 164px,#1a071855 165px,transparent 166px 372px);opacity:.4}
+.zombie .facts i{color:#fc4e3a;text-shadow:1px 1px 0 #2d1737}
+.zombie .titles{pointer-events:none}
+#zbar{gap:clamp(14px,1.6vw,28px);position:relative;min-height:44px;padding-bottom:15px;border-bottom:1px solid #61526a;margin-bottom:17px;line-height:1.3}
+.tally{gap:10px;white-space:nowrap;font:bold 21px/1 var(--mono);letter-spacing:-.07em;color:var(--acid)}
+.tally svg{width:20px;height:31px;transform:rotate(-20deg)}
+#zreport{flex:1;font-size:16px}
+#zreport b,#zreport a span{color:var(--acid);font-weight:bold;white-space:nowrap}
+#zreport a{text-decoration:none}
+#zreport a:hover,#zreport a:hover span{color:#fff}
+#zreport a span{margin-left:5px}
+#zbonus,#zall{line-height:1.3;font-weight:bold;font-size:14px;white-space:nowrap;padding:10px 0}
+#zbonus{padding:9px 15px;background:var(--acid);color:var(--ink);border-radius:3px}
+#zbonus:hover{background:#fff9d3}
+#zall{color:var(--acid);text-underline-offset:4px;text-decoration:underline}#zall:hover{color:white}
+.ztools{gap:6px}
+.ztools button{border:1px solid #716674;border-radius:4px;display:grid;place-items:center;width:40px;height:40px}
+.ztools button:not(:disabled):hover{background:#4e334a;color:var(--acid)}
+.ztools svg{height:19px;width:19px}
+#pausez[aria-pressed=false] .play,#pausez[aria-pressed=true] .pause{display:none}
+#zback{width:100%;background:#221829;color:#fff3de;margin-top:38px;padding:21px 26px;gap:22px}
+#zback svg{width:78px;flex:none;transform:rotate(-7deg);color:var(--acid)}
+#zback b{display:block;font:700 27px var(--serif);letter-spacing:-1px;margin-bottom:3px;color:var(--acid)}
+#zback>span{font-size:15px}
+#zback strong{margin-left:auto;font-size:16px;white-space:nowrap;color:var(--acid)}
+#zback:hover strong{text-decoration:underline;text-underline-offset:4px}
+#zback:hover{background:#372540}
+.footnote{position:relative;margin-top:18px;padding:15px 18px 15px 47px;background:#e3efa3;color:var(--ink);font-size:16px}
+.footnote strong{display:block;text-transform:uppercase;letter-spacing:.8px;font:700 13px/1.4 var(--mono);margin-bottom:4px}
+.footnote svg{position:absolute;left:14px;top:14px;transform:rotate(-19deg);width:22px;height:34px}
+.footnote a{color:var(--hot);font-size:14px;font-weight:bold;white-space:nowrap}
+.bonusart{background:repeating-conic-gradient(from 5deg,#fa5639 0deg 10deg,#f13341 10deg 20deg);height:159px;margin:-34px -34px 26px;display:grid;place-items:center;overflow:hidden}
+.bonusart div{height:105px;padding:7px 60px;display:flex;align-items:center;justify-content:center;gap:20px;width:115%;transform:rotate(-5deg);background:var(--ink);border-block:6px dotted #e9bd85;color:var(--acid)}
+.bonusart svg{height:65px;width:70px;transform:rotate(15deg)}.bonusart svg+svg{color:#fff6c3;transform:rotate(-10deg)}.bonusart svg:last-child{transform:scaleX(-1) rotate(15deg);color:var(--acid)}
+/* The hit areas stay put while the figures move. */
+#hunt{position:absolute;bottom:0;right:0;width:59.72%;aspect-ratio:860/450;pointer-events:none}
+.zlegs,.dead,.guest{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.walker{--dir:1;--tilt:1;--beat:2s;--lag:0s;position:absolute;pointer-events:auto;outline-offset:0;aspect-ratio:164/240;display:block;isolation:isolate;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.walker:focus-visible{outline:2px dashed var(--acid);border-radius:20%}
+.w0{width:17.6%;left:13.8%;bottom:3.4%;--beat:2.2s;--lag:-.4s;z-index:1}
+.w1{width:13.6%;left:27.1%;bottom:13%;--beat:1.9s;--lag:-1.5s}
+.w2{width:16.2%;left:55.5%;bottom:3%;--dir:-1;--beat:2.35s;--lag:-1.2s;z-index:1}
+.w3{width:12.6%;left:72%;bottom:14%;--dir:-1;--beat:1.67s;--lag:-.85s}
+.w4{width:19.2%;left:80%;bottom:2.6%;--dir:-1;--beat:2.8s;--lag:-2s;z-index:1}
+.guest{transform-origin:50% 90%;pointer-events:none}
+.dead{transform:scaleX(var(--dir));filter:drop-shadow(-1.5px 1px 0 #ff913e) drop-shadow(1px -1px 0 #f4cf7d)}
+.walker[aria-pressed=false]:hover .dead,.walker[aria-pressed=false]:focus-visible .dead{filter:drop-shadow(0 -2px 0 #dcff56) drop-shadow(0 0 5px #d5fb59);cursor:pointer}
+.drop{opacity:0;position:absolute;display:flex;gap:5px;align-items:center;justify-content:center;bottom:5%;left:50%;min-width:54px;min-height:37px;color:var(--ink);background:var(--acid);padding:3px 9px;font:bold 16px/1 var(--mono);border:2px solid var(--ink);box-shadow:2px 3px 0 var(--ink);transform:translateX(-50%) rotate(-8deg);transition:opacity .2s .12s}
+.drop svg{width:16px;height:24px;transform:rotate(-13deg)}
+.splat{opacity:0;position:absolute;left:50%;top:40%;transform:translate(-50%,-50%) rotate(-13deg);background:#ff3b25;clip-path:polygon(0 18%,28% 27%,26% 4%,45% 21%,63% 0,69% 23%,96% 7%,89% 36%,100% 52%,84% 66%,98% 98%,65% 76%,53% 100%,44% 81%,24% 93%,27% 72%,0 84%,12% 51%);font:italic 1000 clamp(15px,2.3vw,39px)/1 Arial,sans-serif;letter-spacing:-.07em;text-shadow:1.5px 1px #2d0b24;color:#ffef9c;padding:32% 21%;pointer-events:none}
+.walker[aria-pressed=true] .guest{opacity:0;animation:boot .42s ease-out both}
+.walker[aria-pressed=true] .splat{animation:pow .5s both}
+.walker[aria-pressed=true] .drop{opacity:1}
+.walker[aria-pressed=true]:hover .drop{background:white}
+@keyframes boot{0%{opacity:1;transform:translateY(0)}35%{opacity:1}100%{opacity:0;transform:translate(calc(var(--dir) * -34%), -55%) rotate(calc(var(--dir) * -42deg)) scale(.64)}}
+@keyframes pow{0%{opacity:0;scale:.3}20%,62%{opacity:1;scale:1}100%{opacity:0;scale:1.13}}
+.stagger,.lurch,.skull,.zankle,.zshin,.zreach,.calf{animation:lean var(--beat,2.4s) ease-in-out var(--lag,0s) infinite alternate;transform-box:view-box}
+.stagger{animation-name:shuffle;transform-origin:67px 230px}
+.lurch{transform-origin:57px 142px}
+.skull{animation-name:look;transform-origin:67px 70px;animation-duration:calc(var(--beat) * .72)}
+.zankle{animation-name:shuffle;animation-direction:alternate-reverse;transform-origin:80px 230px}
+.zshin{transform-origin:31px 230px;animation-direction:alternate-reverse}
+.zreach{transform-origin:48px 97px;animation-name:grab;animation-duration:calc(var(--beat) * .7)}
+.calf{animation-name:wiggle;transform-origin:410px 339px}
+.calf.far{transform-origin:440px 337px;animation-direction:alternate-reverse;animation-duration:1.91s}
+@keyframes lean{from{transform:rotate(-3deg)}to{transform:rotate(4deg) translateY(4px)}}
+@keyframes shuffle{from{transform:skewX(-1deg) scaleY(.99)}to{transform:skewX(1deg)}}
+@keyframes look{from{transform:rotate(-7deg)}to{transform:rotate(9deg)}}
+@keyframes grab{from{transform:rotate(-17deg)}to{transform:rotate(13deg)}}
+@keyframes wiggle{from{transform:rotate(-2.8deg)}to{transform:rotate(4.5deg)}}
+#hunt.paused *,#hunt .walker[aria-pressed=true] .dead *{animation-play-state:paused}
+#hunt.paused .guest,#hunt.paused .splat{animation:none}
+@media(prefers-reduced-motion:reduce){.walker[aria-pressed=true] .guest,.walker[aria-pressed=true] .splat{animation:none!important}}
+@media(max-width:1190px){.headtools{gap:15px}.head nav{gap:15px}.head{gap:13px}.head .brand{font-size:21px}.head .cakebtn span{font-size:0}.head .cakebtn span:after{content:'Оладьи?';font-size:13px}.cakebtn{gap:5px}}
+@media(max-width:1040px){#ztoggle{font-size:13px}.head nav{gap:12px}.headtools{gap:12px}.head .brand{font-size:20px}.head{gap:10px}.zombie .facts{font-size:12px}.ztools button{width:36px;height:36px}#zreport{font-size:15px}}
+@media(max-width:970px) and (min-width:871px){.head .cakebtn span{display:none}.head .cakebtn{padding:5px}#ztoggle{gap:5px}.head nav{gap:10px}}
+@media(max-width:870px){.head nav{gap:7px}.zombie .facts{font-size:11px}.drop{font-size:14px;min-width:45px;min-height:32px;padding:2px 6px;gap:3px}.drop svg{width:14px;height:22px}.tally{font-size:18px;gap:6px}#zbar{gap:12px}#zreport,#zall{font-size:14px}#zbonus{padding:7px 10px}.ztools{gap:4px}}
+@media(max-width:720px){
+ #hunt{width:101%;right:-1%}
+ .w0{width:20%;left:1.5%;bottom:2%}.w1{width:16%;left:18%;bottom:12%}
+ .w2{left:55.8%;width:16%}.w3{left:70.5%;width:14%}
+ .zombie .facts{font-size:clamp(11px,3.1vw,16px)}
+ #zbar{display:grid;grid-template-columns:1fr auto auto auto;gap:6px 13px;padding-bottom:13px;margin-bottom:15px}
+ .zombie .console>.frame{padding-top:11px}
+ #zreport{grid-area:2 / 1 / 3 / -1;line-height:1.35;font-size:15px}
+ .ztools{grid-column:4;gap:7px}.ztools button{width:39px;height:39px}
+ #zall{grid-column:3}#zbonus{grid-column:2}
+ .tally{font-size:20px;gap:8px}.tally svg{height:28px;width:18px}
+ #zback{display:grid;grid-template-columns:auto 1fr;gap:8px 17px;padding:18px 16px;margin-top:27px}
+ #zback svg{grid-row:span 2;width:62px}#zback strong{margin:0;font-size:14px}
+ #zback>span{font-size:14px}#zback b{font-size:24px}
+ .bonusart{margin:-24px -24px 22px;height:135px}
+}
+@media(max-width:550px){
+ .head .cakebtn span{display:none}.head .cakebtn{padding:4px 0 4px 2px}
+ .head .brand{font-size:19px}.headtools{gap:10px}
+ #ztoggle{gap:4px}#ztoggle .longmod{display:none}
+ #ztoggle i{width:25px;height:16px}#ztoggle i:after{width:10px;height:10px}#ztoggle[aria-checked=true] i:after{transform:translateX(9px)}
+ #ztoggle svg{width:20px;height:22px}.head{padding-top:8px;gap:8px}
+}
+@media(max-width:425px){
+ #zbar{gap:8px}#zall,#zbonus{font-size:13px}#zbonus{padding:7px 8px}.tally{font-size:17px}
+ .head .brand{font-size:18px;gap:5px}.headtools{gap:10px}.head .brand i{gap:2px}
+ .drop{min-width:0;font-size:12px;padding:1px 4px;gap:3px}.drop svg{width:12px;height:19px}
+}
+@media(max-width:369px){
+ .head .brand{font-size:17px}.head .brand i{display:none}.headtools{gap:7px}#ztoggle{font-size:12px}.tally svg{display:none}
+ .ztools button{width:33px;height:36px}.ztools{gap:4px}.zombie .facts{font-size:10px}#zbar{gap:6px}
+}
 </style>
 </head>
 <body id="top">
@@ -198,22 +327,47 @@ footer{font-size:14px}footer a:last-child{white-space:nowrap}
 <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor" stroke="none"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1m0-15.6-2.1 2.1M6.3 17.7l-2.1 2.1" stroke="currentColor" stroke-width="2"/></symbol>
 <symbol id="moon" viewBox="0 0 24 24"><path fill="currentColor" d="M11 1a11 11 0 1 0 12 13A9 9 0 0 1 11 1ZM18 1l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/></symbol>
 <symbol id="berry" viewBox="0 0 36 28"><g stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M2 21q16 9 32 0M4 16q14 9 28 0M5 12q13 8 26 0M5 10C5 3 31 3 31 10Q19 18 5 10Z"/><circle cx="13" cy="6" r="3" fill="currentColor"/><circle cx="21" cy="8" r="2" fill="currentColor"/></g></symbol>
+<symbol id="zface" viewBox="0 0 40 40">
+ <path d="M5 24 3 16 6 8 13 4 19 1 20 6 24 2 24 6 32 5 37 11 36 23 33 27 33 36 26 38 22 34 21 39 12 37 10 30 5 28Z" fill="currentColor"/>
+ <path fill="#16121b" d="M6 13 14 15 18 19 15 24 9 22 7 19ZM35 10 33 21 24 22 22 16ZM20 21 24 26 17 26ZM14 29 30 27 29 34 19 32 15 35Z"/>
+ <path fill="currentColor" d="M17 29h3v2h-3zM25 28h2v3h-2zM22 30h2v3h-2z"/>
+ <circle fill="#fff6cb" cx="12" cy="19" r="2.1"/><circle fill="#fff6cb" cx="28" cy="17" r="2.4"/>
+</symbol>
+<symbol id="sole" viewBox="0 0 32 50">
+ <g fill="currentColor"><path d="M4 14Q8 8 14 13L20 16Q30 15 26 23L20 33Q20 39 18 45Q15 51 8 47C-1 44 7 33 4 27Q1 20 4 14Z"/>
+ <ellipse cx="6" cy="6" rx="4.4" ry="5.3"/><ellipse cx="15" cy="6" rx="3" ry="4"/><ellipse cx="22" cy="8" rx="2.5" ry="3.5"/><ellipse cx="27" cy="11" rx="2.2" ry="3"/><circle cx="30" cy="16" r="2"/></g>
+</symbol>
 </defs></svg>
 <header><div class="frame head">
 <a class="brand" href="../" aria-label="Баловаться с датой. Выпуск 01"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>Баловаться с датой</a>
 <nav><a href="#scenes">Сцены</a><a href="#compare">День и ночь</a><a href="#things">Макгаффины</a><a href="#method" id="how">Метод</a></nav>
-<button class="cakebtn" data-cake><svg class="icon" aria-hidden="true"><use href="#berry"/></svg><span>Кто просил оладьи?</span></button>
+<div class="headtools"><button id="ztoggle" type="button" role="switch" aria-checked="false" aria-label="Зомби-мод" aria-controls="hunt zbar"><svg class="icon" aria-hidden="true"><use href="#zface"/></svg><span>Зомби<span class="longmod">-мод</span></span><i aria-hidden="true"></i></button>
+<button class="cakebtn" aria-label="Кто просил оладьи?" data-cake><svg class="icon" aria-hidden="true"><use href="#berry"/></svg><span>Кто просил оладьи?</span></button></div>
 </div></header>
 <main>
 <section id="time" aria-label="Выбор времени">
 <div class="sky"><div class="vista">
 <svg id="view" aria-hidden="true" viewBox="0 0 860 450" xmlns="http://www.w3.org/2000/svg"></svg>
 <div class="titles">
-<div class="eyebrow"><span class="issue">№ 02</span> Кино <i></i> Статистика</div>
+<div class="eyebrow regular"><span class="issue">№ 02</span> Кино <i></i> Статистика</div>
+<div class="eyebrow infected"><span class="issue">№ 02</span> Зомби-мод <i></i> Грайндхаус</div>
 <h1><span class="sr">Сутки у Тарантино</span><svg id="logotype" viewBox="0 0 610 235" aria-hidden="true"></svg></h1>
-<div class="facts">10 фильмов <i>✶</i> 64 эпизода <i>✶</i> 24 часа</div>
-</div></div></div>
+<div class="facts infected">5 зомби <i>✶</i> 5 сцен с ногами <i>✶</i> 1 бонус</div>
+<div class="facts regular">10 фильмов <i>✶</i> 64 эпизода <i>✶</i> 24 часа</div>
+</div>
+<div id="hunt" class="infected" role="group" aria-label="Зомби у мотеля. Нажмите на каждого, чтобы открыть пять сцен с ногами"></div>
+</div></div>
 <div class="console"><div class="frame">
+<div id="zbar" class="infected">
+ <div class="tally"><svg class="icon" aria-hidden="true"><use href="#sole"/></svg><b id="zscore">0 / 5</b></div>
+ <div id="zreport" role="status" aria-live="polite" aria-atomic="true"></div>
+ <button id="zbonus" hidden>Бонус ↗</button>
+ <button id="zall">Все 5 сцен ↓</button>
+ <div class="ztools">
+  <button id="pausez" aria-pressed="false" aria-label="Остановить анимацию" title="Остановить анимацию"><svg viewBox="0 0 24 24" class="icon" fill="currentColor" aria-hidden="true"><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/><path class="play" d="M6 3v18L21 12Z"/></svg></button>
+  <button id="resetz" aria-label="Вернуть всех зомби" title="Вернуть всех зомби"><svg viewBox="0 0 24 24" class="icon" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8.6 8.6 0 1 1 .3 6M4 3v7h7"/></svg></button>
+ </div>
+</div>
 <div class="timebar"><div class="timeinfo"><span id="timeofday">08:00</span><div class="clockcaption"><b id="period">Утро</b><span id="timehint">С 08:00 до 08:59</span></div></div>
 <a id="cue" class="cue" href="#scenes"></a>
 <div class="switch mode" role="group" aria-label="Интервал просмотра">
@@ -234,10 +388,10 @@ footer{font-size:14px}footer a:last-child{white-space:nowrap}
 <section class="frame section" id="scenes">
 <div class="chapter"><b>01</b> От рассвета до заката и обратно</div>
 <div class="line rowhead"><h2>В кадре <small id="count"></small></h2>
-<div class="filters"><label class="chek"><input id="exact" type="checkbox">С упоминанием времени</label><label class="pick"><span class="sr">Фильм для сцен и сравнения</span><select id="movie"></select></label></div></div>
+<div class="filters"><label class="chek infected"><input id="onlyfeet" type="checkbox">Только сцены с ногами</label><label class="chek regular"><input id="exact" type="checkbox">С упоминанием времени</label><label class="pick"><span class="sr">Фильм для сцен и сравнения</span><select id="movie"></select></label></div></div>
 <div id="rangeinfo" class="hint" aria-live="polite"></div>
 <div id="focus" class="focus"></div>
-<div class="underlinks"><button data-cake><svg class="icon" aria-hidden="true"><use href="#berry"/></svg> Кто просил черничные оладьи? <span>↗</span></button><a href="#time">К ползунку ↑</a></div>
+<div class="underlinks"><button data-cake><svg class="icon" aria-hidden="true"><use href="#berry"/></svg> Кто просил черничные оладьи? <span>↗</span></button><a class="regular" href="#time">К ползунку ↑</a><a class="infected" href="#top">К зомби ↑</a></div>
 </section>
 <section id="compare" class="compare"><div class="frame section">
 <div class="chapter"><b>02</b> Поведение героев</div>
@@ -254,6 +408,11 @@ footer{font-size:14px}footer a:last-child{white-space:nowrap}
 <h2>А где макгаффин?</h2>
 <p class="short">Ради чего герои пускаются в погоню? Мысленно замените предмет другим. Если погоня всё ещё работает, перед вами хороший кандидат. <a href="#method" id="definition">Как мы решали</a></p>
 <div class="cabinet"><div id="filmList" role="group" aria-label="Выберите фильм для разбора"></div><div id="clue" aria-live="polite"></div></div>
+<button id="zback">
+ <svg aria-hidden="true" viewBox="0 0 86 60"><use href="#sole" width="34" height="50" transform="translate(6 7) rotate(-16 14 25)"/><use href="#zface" x="34" y="4" width="49" height="49" transform="rotate(12 58 28)"/></svg>
+ <span><b>Ноги и зомби</b><span class="regular">В мотель заселились пятеро. Выселять будешь?</span><span class="infected">У мотеля ещё остались дела.</span></span>
+ <strong><span class="regular">Включить зомби-мод ↑</span><span class="infected">К мотелю ↑</span></strong>
+</button>
 </section>
 <div class="frame footnotes">
 <details id="method"><summary>Как считали и откуда данные</summary><div class="notes">
@@ -262,6 +421,9 @@ footer{font-size:14px}footer a:last-child{white-space:nowrap}
 <p>Мы вручную выбрали 64 эпизода из десяти полнометражных режиссёрских работ Квентина Тарантино с 1992 по 2019 год. Два тома «Убить Билла» идут отдельно. Антологии, сериалы и фильмы других режиссёров по его сценариям сюда не входят.</p>
 <p><strong>Если часы названы,</strong> эпизод попадает в соответствующий час. «Почти девять» относится к 08:00–08:59. Приблизительные отметки так и подписаны. Фильтр «С упоминанием времени» учитывает и ремарки сценария, и реплики из фильма. В случае расхождения указываем, откуда взято значение.</p>
 <p><strong>Если есть только ремарка или контекст,</strong> для поиска мы условно считаем днём промежуток с 06:00 до 18:00, ночью — остальное. Утро занимает 06:00–12:00. Для событий после разговора Фабьен о завтраке берём только позднее утро, с 09:00 до 12:00. Вторая половина дня — 12:00–18:00, вечер — 18:00–22:00, поздняя ночь — 22:00–06:00. Правая граница не включается. Это рабочие интервалы, а не время восхода солнца в конкретном городе. Эпизод с пометой DAY виден во всех двенадцати дневных часах, но в итогах учитывается один раз.</p>
+<h3>Что делает зомби-мод</h3>
+<p>Пять зомби у мотеля ведут к пяти эпизодам из тех же 64. В каждом из них крупный план ноги, ступня или обувь помогают рассказать историю. Это подборка примеров. Сплошного подсчёта босых ног в фильмографии пока никто в редакции не выдержал.</p>
+<p>Пинок выбирает эпизод и переводит часы на день или ночь. Ползунок и фильтр «Только сцены с ногами» позволяют найти те же эпизоды без игры. График по-прежнему учитывает все эпизоды выбранного фильма. Зомби живут только на афише. Бонусный фильм в расчёты не входит.</p>
 <h3>Что сравниваем</h3>
 <p>Единица наблюдения — действие героя или группы. В одной длинной сцене могут быть разные решения. Например, на складе Блондин нападает, Оранжевый спасает. Каждому эпизоду мы присвоили одну ведущую категорию. Спасение другого попадает в «Помогают», собственное спасение — в «Выбираются». Долю считаем внутри своей половины суток и округляем до целого процента.</p>
 <p>Выборка авторская. Это повод пересмотреть конкретные сцены, а не оценка частоты насилия во всей фильмографии. Эпизоды с одним героем и макгаффины можно листать отдельно от фильтра времени.</p>
@@ -387,9 +549,19 @@ $('view').innerHTML=`
 </defs>
 <g opacity="var(--stars)">${sky}</g>
 <g id="astro">
+ <g class="infected">
+ <circle r="140" fill="#ff8552" opacity=".08"/><circle r="117" fill="#ff713f" opacity=".21"/>
+ <circle r="101" fill="#ff5435" stroke="#ffc158" stroke-width="2.6"/>
+ <circle r="96" fill="none" stroke="#ff9755" stroke-width="1.5"/>
+ <g fill="#be1c37" opacity=".56"><path d="M-51 -85Q-101 -22 -54 56Q-36 85 30 94Q-46 117 -91 43Q-121 -29 -51 -85Z"/>
+ <circle cx="-53" cy="-43" r="13"/><circle cx="-33" cy="-32" r="5"/><circle cx="55" cy="32" r="17"/><circle cx="40" cy="56" r="8"/><circle cx="30" cy="29" r="5"/></g>
+ <path d="M-120 -39h130l-78 6zM6 34l112 -3 -1 3 -67 3zM-41 74h80l-31 3z" fill="var(--sky)" opacity=".55"/>
+ <path d="M-78 -57q10 -2 18 5l1 -6 3 3 4 -3v5q9 -9 23 -9l-10 6 -3 6 -7 -1 -8 8 -6 -6 -6 1q-1 -6 -9 -9M-41 -75q7 0 12 3l2 -3 2 2q8 -7 16 -6l-6 5 -2 4h-5l-5 5 -4 -4h-6Z" fill="#1d1021"/>
+</g>
+ <g class="regular">
  <circle r="181" fill="url(#halo)" opacity="var(--rays)"/><circle r="84" fill="#fff2b1" opacity="var(--rays)"/>
  <path d="M15 -47A50 50 0 1 0 46 17A48 48 0 0 1 15 -47" fill="#ffe9b6" opacity="var(--stars)"/>
-</g>
+</g></g>
 <g fill="var(--cloud)" opacity=".45">
  <path d="M42 122l153 -9 99 4 34 4-114 -1zM308 67l191 -9 107 2 -116 7Z"/>
  <path d="M352 149l120 -10 58 3 117 -5 34 9 -116 4zM-40 183l206 -11 191 3 -93 7 -125 -1zM641 102l113 -11 107 4 10 9z"/>
@@ -433,7 +605,8 @@ $('view').innerHTML=`
   <g fill="#fff2bd" transform="translate(9 12)">${stars}<g transform="translate(148 1) scale(.53)">${stars}</g></g>
  </g>
  <path d="M-48 140l49 -32v16h165v36H1v14z" fill="#231c24" stroke="var(--neon)" stroke-width="3"/>
- <text x="80" y="150" fill="var(--neon)" font-size="23" letter-spacing="4" font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">VACANCY</text>
+ <text x="80" y="150" fill="var(--neon)" font-size="23" letter-spacing="4" font-family="Arial,sans-serif" font-weight="900" text-anchor="middle" class="regular">VACANCY</text>
+ <text class="infected" x="80" y="150" fill="var(--neon)" font-size="23" letter-spacing="4" font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">BRAINS</text>
  <path d="M-30 141L-8 128v25Z" fill="var(--sign)"/>
  <g transform="translate(-55 20) rotate(-12)" fill="#e33923" stroke="#402221" stroke-width="2">${burst}<circle r="10" fill="#ffdd71"/></g>
 </g>
@@ -495,10 +668,97 @@ const palettes=[
 ['#eb7350','#ff9452','#fb5340','#231b24','#ffcc48','#ffb457','#ed6652','#b74650','#743549','#251d29','#ba5949','#ffc769','#ff552c','#fff485','#ef7840','#b4221a','#5a2034','#b48475','#341f28','#f99041'],
 ['#282044','#893869','#f56b5b','#fff4c7','#d53927','#b66070','#d75658','#853852','#522b54','#21172e','#733646','#ffbb61','#ff4c28','#fff5ab','#e46742','#8c232c','#511d2c','#9c6281','#221932','#ce7c53']
 ];
+/* Alternate ink separations and the motel's five night guests. */
+const zPalettes=[
+ ['#110b24','#49204f','#e5334b','#dcff54','#df2142','#c85576','#c53055','#753252','#401f48','#160e22','#6e3753','#ffb048','#fa3742','#e3ff56','#ff8742','#ca1838','#53102e','#726086','#1e1226','#c33349'],
+ ['#37224a','#af3a56','#ff9236','#fbf672','#cc1340','#ffbf75','#f97a49','#9f3053','#5b254e','#180f22','#803b4d','#ffd553','#ff4632','#dfff5d','#f8863a','#ba1d3b','#561b31','#9a6076','#21142d','#eb8640'],
+ ['#bde844','#e9ed67','#fe8d35','#1c1227','#ff4627','#f7ffb4','#ff8132','#99514a','#642e44','#180e23','#b2473f','#ffd24a','#f33c28','#d7ff66','#fa7628','#bf0f2b','#530d24','#477379','#22132a','#f8b339'],
+ ['#36b5a2','#b4ed58','#f9c037','#180f25','#fe5025','#def98e','#f7b349','#776837','#513746','#170f23','#b3463c','#ffdc5d','#f53a37','#e4ff6a','#fc7a30','#c41432','#5e0b28','#3e847e','#1c1526','#f4b536'],
+ ['#fd7742','#ffac3b','#e83746','#170e23','#dcf551','#ffd066','#d03748','#a72351','#571a46','#180d20','#a4364e','#ffc540','#f93734','#d5ff56','#ff8f48','#c6102c','#600e29','#a84564','#220f28','#f5a034'],
+ ['#201237','#7e295a','#fa3b3f','#eeff68','#e52945','#e77881','#c6334e','#92204a','#41173c','#160d22','#802344','#ffbf42','#fc2938','#dfff54','#ff8846','#c31836','#510f27','#774374','#1c1025','#ec5b48']
+];
+const windowLegs = `<svg class="zlegs" viewBox="0 0 860 450" aria-hidden="true">
+ <g stroke="#22111f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <g class="calf far">
+ <path fill="#ed8054" d="M460 335Q456 323 446 306C435 272 420 253 402 231L379 199C375 191 373 184 369 179Q362 168 350 161L343 153Q340 146 335 148Q325 138 321 147Q314 147 315 156Q310 158 315 165Q311 171 320 179L339 192C352 204 347 220 355 223L365 225Q380 240 392 277Q397 303 418 336Z"/>
+ <path d="M318 170L335 177L343 182Q356 198 354 207L364 210L383 231L408 271L441 335H417Q402 317 392 284L380 247L365 225L356 223C349 220 354 202 337 191L318 178Z" fill="#b73335" stroke="none"/>
+ <path d="M335 148l2 7m-15 -7 4 7m-11 2 6 7m27 16q10 5 11 11" fill="none" stroke-width="2.4"/>
+ <path d="M417 263q18 23 27 54l-14 -19zM352 168l8 11 -13 -9Z" fill="#ffd590" stroke="none"/></g>
+ <g class="calf near">
+ <path fill="#ffb45f" d="M380 338C372 320 354 303 344 279Q332 250 314 243C302 240 297 246 290 234Q280 211 253 201C245 198 242 193 244 188Q237 184 241 177Q238 168 246 168Q245 158 253 158Q257 151 265 155L288 167Q307 177 317 202Q320 213 337 227C359 246 381 257 391 271Q407 290 430 336Z"/>
+ <path fill="#e95432" stroke="none" d="M247 185Q270 196 280 207L296 220L309 226Q313 235 328 240L370 284L394 316L413 336L381 337L349 290Q335 251 314 243Q293 246 288 229Q281 211 253 200Q241 193 247 185"/>
+ <path fill="#fff1a1" stroke="none" d="M264 159L288 171Q306 182 310 202L297 187ZM339 232Q391 265 403 294L398 297L372 264Z"/>
+ <path d="M253 159l9 6m-16 3 10 5m-15 4 11 5m-8 7 12 4M270 177l13 6m29 39q6 0 9 5m-13 9q6 4 11 -1" stroke-width="2" fill="none"/>
+ <path d="M255 158q6 -6 14 2l-6 7zM246 168l7 -5 6 6 -5 5zM241 177l5 -3 7 6 -5 4z" fill="#e41435" stroke="none"/>
+ <path d="M330 241l10 -13m-5 18 11 -12" fill="none" stroke="#251129" stroke-width="2.4"/><circle fill="#e7ff4c" cx="341" cy="236" r="4" stroke-width="2"/>
+ </g>
+ <path d="M365 340L450 338L477 336" fill="none" stroke="#1b131e" stroke-width="6"/><path d="M366 344L476 339" fill="none" stroke="#ffdf8a" stroke-width="2.5"/>
+ </g></svg>`;
+const haircuts=[
+ '<path d="M59 62 44 58 49 51 32 51 44 43 28 36Q56 36 56 23L35 20Q51 17 65 10Q82 2 102 16Q118 20 113 36L101 29Q88 33 71 26L66 50 61 44Z"/><path fill="#89435a" d="M53 23Q84 3 103 23L78 18Z"/>',
+ '<path d="M56 76Q31 79 25 59L32 61Q17 41 39 31Q37 6 62 16Q86 -10 99 15Q121 17 113 43L98 32 94 46 84 28Q70 45 58 42L60 59Z"/><circle cx="45" cy="22" r="17"/><path fill="#b92d43" d="M39 32Q42 18 65 13L69 20Q49 18 39 32Z"/>',
+ '<path stroke="#160e20" stroke-width="4" fill="#f63658" d="M50 49 34 35 50 34 40 16 61 25 60 0 76 19 88 1 92 18 110 6 105 30Q77 18 60 40Z"/>',
+ '<path fill="#e82741" stroke="#150f25" stroke-width="4" d="M59 32L70 6Q94 -1 116 20L106 39Q94 26 59 32Z"/><path d="M55 33Q91 15 119 45L95 42 85 31 72 41 61 51Z"/><path d="M74 12l30 11" stroke="#ffdb62" stroke-width="4"/>',
+ '<path d="M39 81Q29 69 45 50Q28 63 26 57Q39 53 39 39C38 14 57 12 66 17L78 11L76 16L103 11L96 19Q122 16 114 41Q94 33 92 24Q77 46 63 41L64 61L51 63Z"/><path d="M40 48Q53 13 80 22L58 28Z" fill="#56597b"/>'
+];
+const clothes=[
+ '<path d="M66 76L77 83 70 136 52 83Z" fill="#ffe4a0"/><path d="M60 88L67 81 72 90L68 97 76 122 70 139 62 123 64 96Z" fill="#f33334"/>',
+ '<path d="M47 112L79 119L85 157L27 159Z" fill="#ffe48c"/><path d="M47 120l17 4 -4 9 -6 -5 -6 6Z" fill="#a42436"/>',
+ '<path d="M72 75L82 82L63 93L47 82Z"/><path d="M51 79l4 -10 4 11 6 -7 1 11Z" fill="#fada6f"/><path d="M43 132l31 -16M43 124l26 -14" stroke="#160f25" stroke-width="5"/>',
+ '<path d="M50 83l30 6M45 126l32 4" fill="none" stroke="#fdc460" stroke-width="4"/><g fill="#ffda67"><circle cx="66" cy="99" r="3"/><circle cx="61" cy="115" r="3"/></g>',
+ '<path d="M39 113l39 8M40 126l35 7M45 92l33 5M50 82l-5 58M69 86l-10 49" stroke="#100e22" stroke-width="5" opacity=".72"/>'
+];
+const threads=['#46385d','#ef3940','#68538c','#a72037','#257680'];
+const skin=['#b4dd62','#85dab2','#c6e653','#e0c366','#95c066'];
+const shade=['#598e52','#398d79','#779d40','#b5763a','#548257'];
+const claw='<path d="M0 4 12 -3 22 -2 25 1 21 2 15 1 12 5 29 3 32 9 30 13 27 8 20 10 27 14 26 20 23 19 22 15 16 14 19 20 15 21 11 15 6 14 -1 12Z" stroke-width="3" stroke-linejoin="round"/>';
+function guest(i){
+ const outline='#150f20', dark=shade[i],pale=skin[i],coat=threads[i];
+ const look=[-7,8,0,12,-5][i],hand=[4,-15,-6,8,-17][i];
+ return `<svg class="dead" viewBox="0 0 164 240" aria-hidden="true">
+ <ellipse cx="66" cy="231" rx="64" ry="6" fill="#130e1e" opacity=".83"/>
+ <g class="stagger" fill="${outline}" stroke="${outline}" stroke-linejoin="round" stroke-width="4">
+ <g class="zankle">
+ <path d="M58 128 80 127 99 171 91 219 97 223 117 224 120 233 76 232 74 217 69 220 74 186 67 190 69 178 43 150Z"/>
+ <path d="M81 152 92 168 84 183 78 180Z" fill="${dark}" stroke="none"/>
+ <path d="M77 224l14 -2 16 7 -24 -2" fill="#9b5360" stroke="none"/></g>
+ <g class="zshin">
+ <path d="M34 126 63 132 55 175 44 187 29 219 32 223 52 225 54 232 10 232 5 221 16 211 24 181 18 185 29 166Z"/>
+ <path d="M32 151L40 140 37 170 31 181 27 201 21 207Z" fill="${coat}" stroke="none"/>
+ <path d="M21 201L32 192 34 204 29 201 30 211 17 214Z" fill="${pale}" stroke="none"/></g>
+ <g class="lurch">
+ <g transform="rotate(${hand} 75 94)">
+ <path fill="${dark}" d="M65 79 91 81 111 80 131 67 136 77 109 93 76 101Z"/>
+ <g transform="translate(127 65) rotate(-23)" fill="${dark}">${claw}</g></g>
+ <path d="M50 74 71 65 88 84 77 123 86 156 70 147 67 159 56 148 30 156 33 146 22 156 29 125 25 133 32 100Q34 81 50 74" fill="${coat}"/>
+ <path stroke="none" d="M51 78 65 81 45 112 58 104 40 141 34 136 27 149 32 117 26 130 36 88Z"/><g stroke="none">${clothes[i]}</g>
+ <path d="M53 53 81 57 70 84 54 78Z" fill="${dark}"/>
+ <g class="skull"><g transform="rotate(${look} 80 52)">
+ <path d="M55 48Q49 25 72 19Q108 13 111 40L108 51 114 61 105 60 105 67 98 66 103 75 94 82 76 77 66 63 59 65Q43 57 48 45Z" fill="${pale}"/>
+ <path stroke="none" fill="${dark}" d="M53 46L68 31 77 34 69 48 75 57 88 59 74 66 94 79 79 76 67 61 56 60Z"/>
+ <g stroke="none">${haircuts[i]}</g>
+ <path d="M72 44Q75 38 85 42L92 50Q87 61 74 54ZM97 50 106 42 107 51 100 56 96 54ZM94 52 99 60 91 58Z" stroke-width="1.7"/>
+ <g stroke="none" fill="#fcffad"><circle cx="82" cy="49" r="4.4"/><circle cx="103" cy="50" r="3.1"/></g>
+ <path d="M79 63 96 62 105 67 101 75 88 73Z" stroke-width="1"/><path d="M86 63l4 6 2 -5 4 6 1 -6M95 72l4 -4 1 6" fill="#ffefe0" stroke="none"/>
+ <path d="M85 68l-2 9 6 7 1 -11z" fill="#dc2342" stroke="none"/>
+ <path d="M63 57l-7 -7m15 17 9 -4M89 30l-2 4 6 -1 -2 5" fill="none" stroke-width="2"/>
+ ${i===1?'<circle cx="57" cy="64" r="7" fill="none" stroke="#ffc836" stroke-width="3"/>':''}</g></g>
+ <g class="zreach">
+ <path fill="${pale}" d="M67 99 88 115 129 96 136 110 88 135 57 115Z"/>
+ <path d="M65 109 90 123 126 107 93 131 85 130Z" fill="${dark}" stroke="none"/>
+ <path d="M38 104Q30 83 52 82L79 100 72 103 78 109 65 108 64 126Z" fill="${coat}"/>
+ <path d="M41 92 58 95 53 97 60 105 53 104 62 118 42 103Z" stroke="none"/>
+ <g fill="${pale}" transform="translate(125 96) rotate(-10)">${claw}</g>
+ <path d="M104 111L108 115M100 114l4 5" stroke-width="2"/>
+ </g></g></g></svg>`;
+}
+function motelGuests(){
+ return windowLegs+seq(5,i=>`<button class="walker w${i}" data-kick="${i}" aria-label="Пнуть зомби ${i+1}" aria-pressed="false"><span class="guest">${guest(i)}</span><span class="splat" aria-hidden="true">БАЦ!</span><span class="drop" aria-hidden="true">${icon('sole')} ${pad(i+1)}</span></button>`);
+}
 function paint(h){
  const phase=h<5||h>20?0:h<7?1:h<11?2:h<16?3:h<18?4:5;
  const isNight=h<6||h>=18;
- 'zenith sky horizon title shade cloud rim ridge ridge2 inkSky motel windows sign neon bodyLit paint deep glass road street'.split(' ').forEach((key,i)=>root.style.setProperty('--'+key,palettes[phase][i]));
+ 'zenith sky horizon title shade cloud rim ridge ridge2 inkSky motel windows sign neon bodyLit paint deep glass road street'.split(' ').forEach((key,i)=>root.style.setProperty('--'+key,(hunt.on?zPalettes:palettes)[phase][i]));
  root.style.setProperty('--stars',isNight?1:0);
  root.style.setProperty('--rays',isNight?0:1);
  root.style.setProperty('--beam',isNight ? .53 : 0);
@@ -520,9 +780,135 @@ const filmOf=id=>films.find(f=>f.id===id);
 const eventOf=id=>events.find(e=>e.id===id);
 const srcName=(f,i)=>f.id==='ou'?i?'Анализ Дэвида Бордуэлла':'Расшифровка':f.id==='he'?i?'Сценарий':'Расшифровка':i?'Расшифровка':'Сценарий';
 const outLink=(f,i)=>'<a target="_blank" rel="noopener noreferrer" href="'+f.links[i]+'">'+srcName(f,+i)+' ↗</a>';
+/* Only these five annotations belong to the extra feature. The guests are
+   interactive artwork and never enter the film corpus or its chart. */
+const footScenes=new Map([
+ ['pf9', {short:'Мия босиком. Винсент в носках.',note:'В Jack Rabbit Slim’s на танцпол нельзя в обуви. Мия выходит босиком, Винсент остаётся в носках. Перед твистом у обоих одинаковые правила и очень разный уровень энтузиазма.',ref:'https://www.youtube.com/watch?v=o5qXCzknxn8',source:'Miramax'}],
+ ['ou1', {short:'Шэрон заняла ещё одно место. Ногами.',note:'Шэрон снимает сапоги и кладёт босые ноги на спинку впереди. На экране она кинозвезда. В зале — тот самый человек, который сидит у тебя за спиной.',ref:'https://www.nylon.com/entertainment/once-upon-time-hollywood-review',source:'Nylon'}],
+ ['dp1', {short:'Абернати спит. Ноги в окне.',note:'В полной версии фильма Абернати спит на заднем сиденье, высунув ноги в окно. Майк подходит и проводит пальцем по её стопе. До погони ещё далеко, а в машине уже небезопасно.',ref:'https://alwaysontherun.net/script-DeathProof.pdf#page=86',source:'Сценарий, с. 83'}],
+ ['ib5', {short:'Бриджит попалась на размере обуви.',note:'Ланда снимает с ноги Бриджит одну туфлю и надевает другую, найденную в таверне. Золушке в этот раз было бы сильно лучше, если бы жало.',ref:'https://bluecatscreenplay.com/wp-content/uploads/2024/03/Inglourious-Basterds-Script.pdf#page=137',source:'Сценарий, с. 137'}],
+ ['k14', {short:'Большой палец наконец пошевелился.',note:'Камера переводит взгляд с лица Невесты на большой палец ноги и обратно. У нас тут фильм про месть. Первая победа измеряется в миллиметрах.',ref:'https://www.quentintarantino.de/download/kill_bill_screenplay.pdf#page=31',source:'Сценарий, с. 31'}]
+]);
+const footIds=Array.from(footScenes.keys());
+const footFilms=new Set(footIds.map(id=>eventOf(id).film));
+const hunt={on:false,only:false,hit:new Set(),resume:null,paused:false,ready:false};
+const feetOnly=()=>hunt.on&&hunt.only;
+function footnote(id){
+ const x=footScenes.get(id);
+ if(!hunt.on||!x)return '';
+ return '<aside class="footnote">'+icon('sole')+'<div><strong>Ноги в кадре</strong> '+x.note+' <a href="'+x.ref+'" target="_blank" rel="noopener noreferrer">'+x.source+' ↗</a></div></aside>';
+}
+function syncFootFilter(){
+ if(!hunt.ready)return;
+ $('onlyfeet').checked=feetOnly();
+ $('movie').innerHTML=feetOnly()?'<option value="*">Все 5 фильмов с ногами</option>'+films.filter(f=>footFilms.has(f.id)).map(f=>'<option value="'+f.id+'">'+f.title+'</option>').join(''):filmOptions;
+}
+function renderCatch(){
+ const total=hunt.hit.size,x=footScenes.get(state.sel);
+ const visible=x&&hunt.hit.has(footIds.indexOf(state.sel))&&rowsFor().some(e=>e.id===state.sel);
+ const caption=visible?'<a href="#scenes">'+x.short+' <span>Сцена ↘</span></a>':total===5?'Все пятеро выселены. Бонус открыт!':total?'Пни ещё одного зомби на афише.':'<b>Пни зомби!</b> Каждый откроет сцену с ногами.';
+ if($('zreport').innerHTML!==caption)$('zreport').innerHTML=caption;
+}
+function renderHunt(){
+ const total=hunt.hit.size;
+ $('zscore').textContent=total+' / 5';
+ $('zbonus').hidden=total!==5;
+ $('resetz').disabled=!total;
+ $('hunt').querySelectorAll('[data-kick]').forEach((b,i)=>{
+  const done=hunt.hit.has(i);
+  b.setAttribute('aria-pressed',String(done));
+  b.setAttribute('aria-label',done?'Снова показать сцену '+(i+1)+' — '+filmOf(eventOf(footIds[i]).film).title:'Пнуть зомби '+(i+1));
+ });
+ renderCatch();
+}
+function setMotion(stop){
+ hunt.paused=stop;
+ $('hunt').classList.toggle('paused',stop);
+ $('pausez').setAttribute('aria-pressed',String(stop));
+ const msg=stop?'Запустить анимацию':'Остановить анимацию';
+ $('pausez').setAttribute('aria-label',msg);
+ $('pausez').title=msg;
+}
+function kick(i){
+ if(!hunt.on||!footIds[i])return;
+ const id=footIds[i],e=eventOf(id);
+ hunt.hit.add(i);hunt.only=true;
+ state.exact=false;state.film='*';state.sel=id;
+ state.mode=isDay(e)?'day':'night';
+ state.h=({am:8,light:14,dark:23})[e.slot];
+ state.clue=state.hero=films.findIndex(f=>f.id===e.film);
+ syncFilm();renderClock();renderFocus(true);renderChart();renderPair();renderClue();
+}
+function huntMode(on,updateURL=true){
+ if(on===hunt.on)return;
+ if(on){
+  hunt.resume={...state};
+  if(!hunt.ready){
+   $('hunt').innerHTML=motelGuests();
+   hunt.ready=true;
+   setMotion(window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+  hunt.only=true;
+  Object.assign(state,{h:23,mode:'night',exact:false,film:'*',sel:'pf9'});
+ }else{
+  Object.assign(state,hunt.resume);
+ }
+ hunt.on=on;
+ root.classList.toggle('zombie',on);
+ $('ztoggle').setAttribute('aria-checked',String(on));
+ $('zback').setAttribute('aria-label',on?'К зомби у мотеля':'Включить зомби-мод и перейти к мотелю');
+ if(updateURL){
+  const url=new URL(location.href);
+  if(on)url.searchParams.set('zombie','1');else url.searchParams.delete('zombie');
+  url.hash='';
+  history.replaceState(history.state,'',url);
+ }
+ syncFilm();renderClock();renderFocus(true);renderChart();renderPair();renderClue();
+}
+function specialFeature(){
+ if(!hunt.on||hunt.hit.size!==5)return;
+ openBox(`<div class="bonusart" aria-hidden="true"><div>${icon('zface')}${icon('sole')}${icon('zface')}</div></div>
+ <div class="chapter">Сеанс № 2 · Грайндхаус · 2007</div>
+ <h3 id="dialogTitle">Нога-пулемёт</h3>
+ <p>Кто собрал в одном кадре ногу и толпу зомби? <b>Роберт Родригес.</b> В «Планете страха» Черри Дарлинг лишается правой ноги. Сначала ей ставят ножку от стола. Потом — пулемёт.</p>
+ <p>А Тарантино здесь при чём? В «Грайндхаусе» эти фильмы шли одним сеансом. Сначала «Планета страха» Родригеса, потом «Доказательство смерти» Тарантино. У одного нога стреляет, у другого торчит из окна.</p>
+ <p class="proof"><a href="https://www.latimes.com/archives/la-xpm-2007-apr-01-ca-mcgowan1-story.html" rel="noopener noreferrer" target="_blank">Los Angeles Times ↗</a> · <a href="https://www.rottentomatoes.com/m/grindhouse" rel="noopener noreferrer" target="_blank">Grindhouse ↗</a></p>
+ <button class="inline" id="zreplay">Заселить мотель заново ↻</button>`);
+ $('zreplay').onclick=()=>{dlg.close();restartHunt();point('top');$('hunt').querySelector('button').focus({preventScroll:true})};
+}
+function restartHunt(){
+ hunt.hit.clear();hunt.only=true;
+ Object.assign(state,{h:23,mode:'night',exact:false,film:'*',sel:'pf9'});
+ syncFilm();renderClock();renderFocus(true);renderChart();
+}
+function setupHunt(){
+ $('ztoggle').onclick=()=>huntMode(!hunt.on);
+ $('zback').onclick=()=>{
+  if(!hunt.on)huntMode(true);
+  else if(location.hash)history.replaceState(history.state,'',location.pathname+location.search);
+  point('top');$('hunt').querySelector('button').focus({preventScroll:true});
+ };
+ $('onlyfeet').onchange=e=>{
+  hunt.only=e.target.checked;
+  if(feetOnly()&&!footFilms.has(state.film))state.film='*';
+  state.exact=false;
+  if(!rowsFor().length)state.mode='all';
+  syncFilm();renderClock();renderFocus(true);renderChart();
+ };
+ $('zall').onclick=()=>{
+  hunt.only=true;state.film='*';state.exact=false;syncFilm();
+  changeTime('all',state.h);renderChart();point('scenes');
+ };
+ $('pausez').onclick=()=>setMotion(!hunt.paused);
+ $('resetz').onclick=restartHunt;
+ $('zbonus').onclick=specialFeature;
+ const linked=()=>new URLSearchParams(location.search).get('zombie')==='1';
+ window.addEventListener('popstate',()=>huntMode(linked(),false));
+ if(linked())huntMode(true,false);
+}
 const state={h:8,mode:'hour',film:'*',exact:false,stat:'pct',sel:'pf1',hero:1,clue:1};
 const listFilms=()=>events.filter(e=>state.film==='*'||e.film===state.film);
-const rowsFor=()=>listFilms().filter(e=>(!state.exact||precise[e.id])&&(state.mode==='all'||(state.mode==='hour'?fits(e,state.h):isDay(e)===(state.mode==='day')))).sort((a,b)=> {
+const rowsFor=()=>listFilms().filter(e=>(!feetOnly()||footScenes.has(e.id))&&(!state.exact||precise[e.id])&&(state.mode==='all'||(state.mode==='hour'?fits(e,state.h):isDay(e)===(state.mode==='day')))).sort((a,b)=> {
  const rank=e=>precise[e.id]?+e.slot*60+(Number(precise[e.id].slice(-2))||0):2000+(bands[e.slot][2]+24-bands[e.slot][1])%24;
  return rank(a)-rank(b);
 });
@@ -544,9 +930,10 @@ function renderClock(){
 const navBtns=(attr,idx,n)=>'<div class="switchers"><button data-'+attr+'="-1" aria-label="Предыдущий эпизод" '+(n<2?'disabled':'')+'>←</button><span>'+pad(idx+1)+' / '+pad(n)+'</span><button data-'+attr+'="1" aria-label="Следующий эпизод" '+(n<2?'disabled':'')+'>→</button></div>';
 const rangeLabel=()=>({hour:pad(state.h)+':00–'+pad(state.h)+':59',day:'День · 06:00–18:00',night:'Ночь · 18:00–06:00',all:'Все 24 часа'})[state.mode];
 function renderFocus(keep=false){
+ if(hunt.on)renderHunt();
  const rows=rowsFor();
  $('count').textContent=pad(rows.length);
- $('rangeinfo').textContent=rangeLabel()+'  /  '+(state.film==='*'?'Все фильмы':filmOf(state.film).title)+'  /  Подходит эпизодов — '+rows.length;
+ $('rangeinfo').textContent=rangeLabel()+'  /  '+(state.film==='*'?(feetOnly()?'Фильмы с ногами':'Все фильмы'):filmOf(state.film).title)+'  /  Подходит эпизодов — '+rows.length;
  $('exact').checked=state.exact;
  if(!rows.length){
    $('cue').innerHTML='<b>Нет подходящих эпизодов ↓</b><span>Проверить фильтры</span>';
@@ -560,8 +947,9 @@ function showScene(id){
  const rows=rowsFor(),n=rows.findIndex(e=>e.id===id);
  if(n<0)return;
  const e=rows[n],f=filmOf(e.film);state.sel=id;
+ if(hunt.on)renderCatch();
  $('cue').innerHTML='<b>'+e.name+' ↘</b><span>'+e.who+' · '+clockName(e)+(precise[e.id]?'':' · Час неизвестен')+'</span>';
- $('current').innerHTML='<div class="topline"><div class="clocktag">'+icon(isDay(e)?'sun':'moon')+clockName(e)+'</div><div class="kind">'+acts[e.act]+'</div></div><div class="pic">'+f.title+' · '+f.year+'</div><h3>'+e.name+'</h3><div class="who">'+e.who+'</div><p class="text">'+e.body+'</p>'+(id==='pf1'||id==='pf6'?'<button class="inline" data-cake>Вся история завтрака ↗</button>':'<button class="inline" data-linkclue="'+f.id+'">Что здесь с макгаффином? ↓</button>')+'<div class="proof">'+e.proof+' '+outLink(f,e.src)+'</div>';
+ $('current').innerHTML='<div class="topline"><div class="clocktag">'+icon(isDay(e)?'sun':'moon')+clockName(e)+'</div><div class="kind">'+acts[e.act]+'</div></div><div class="pic">'+f.title+' · '+f.year+'</div><h3>'+e.name+'</h3><div class="who">'+e.who+'</div><p class="text">'+e.body+'</p>'+footnote(id)+(id==='pf1'||id==='pf6'?'<button class="inline" data-cake>Вся история завтрака ↗</button>':'<button class="inline" data-linkclue="'+f.id+'">Что здесь с макгаффином? ↓</button>')+'<div class="proof">'+e.proof+' '+outLink(f,e.src)+'</div>';
  pressed('[data-select]','select',id);
  $('qnav').querySelector('span').textContent=pad(n+1)+' / '+pad(rows.length);
  const list=$('scrollset'),btn=list.querySelector('[aria-pressed=true]');
@@ -571,8 +959,11 @@ function showScene(id){
 function changeTime(mode,h){
  state.mode=mode;state.h=h;renderClock();renderFocus()
 }
-function syncFilm(){for(const p of ['movie','compareFilm'])$(p).value=state.film}
+function syncFilm(){
+ syncFootFilter();
+ for(const p of ['movie','compareFilm'])$(p).value=state.film}
 function setFilm(id){
+ if(feetOnly()&&id!=='*'&&!footFilms.has(id))hunt.only=false;
  state.film=id;syncFilm();
  if(id!=='*'){state.hero=state.clue=films.findIndex(f=>f.id===id);renderPair();renderClue()}
  if(!rowsFor().length){state.exact=false;state.mode='all';renderClock()}
@@ -634,6 +1025,7 @@ function actDialog(act){
 }
 function jump(id){
  if(dlg.open)dlg.close();
+ if(feetOnly()&&!footScenes.has(id))hunt.only=false;
  const e=eventOf(id);state.film=e.film;state.exact=false;state.sel=id;syncFilm();
  state.hero=state.clue=films.findIndex(f=>f.id===e.film);
  state.mode=precise[e.id]?'hour':isDay(e)?'day':'night';
@@ -642,6 +1034,7 @@ function jump(id){
 }
 document.addEventListener('click',ev=>{
  const b=ev.target.closest('button');if(!b)return;const a=b.dataset;
+ if(a.kick!==undefined)kick(+a.kick);
  if(a.mode)changeTime(a.mode,({hour:state.h,day:13,night:23,all:state.h})[a.mode]);
  if(a.select)showScene(a.select);
  if(a.step){const l=rowsFor();showScene(l[(l.findIndex(e=>e.id===state.sel)+l.length+Number(a.step))%l.length].id)}
@@ -649,7 +1042,7 @@ document.addEventListener('click',ev=>{
  if(a.shift){state.clue=(state.clue+10+Number(a.shift))%10;renderClue()}
  if(a.film){state.clue=films.findIndex(f=>f.id===a.film);renderClue()}
  if(a.linkclue){state.clue=films.findIndex(f=>f.id===a.linkclue);renderClue();point('things')}
- if(a.see){state.exact=false;state.mode='all';renderClock();setFilm(a.see);point('scenes')}
+ if(a.see){hunt.only=false;state.exact=false;state.mode='all';renderClock();setFilm(a.see);point('scenes')}
  if(a.act)actDialog(a.act);
  if(a.jump)jump(a.jump);
  if('cake' in a)cake();
@@ -664,5 +1057,6 @@ function method(){if(location.hash==='#method')$('method').open=true}
 $('how').onclick=$('definition').onclick=()=>{$('method').open=true};
 window.addEventListener('hashchange',method);window.addEventListener('resize',alignMovie);
 syncFilm();renderClock();renderFocus(true);renderChart();renderPair();renderClue();method();
+setupHunt();
 
 </script></body></html>
