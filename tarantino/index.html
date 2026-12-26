@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сутки у Тарантино — Баловаться с датой, № 02</title>
+<meta name="description" content="Как меняются герои Тарантино от завтрака до полуночи? Двигайте часы, сравнивайте 64 эпизода из десяти фильмов и ищите макгаффины.">
+<link rel="canonical" href="https://buhaautilla.github.io/data-play/tarantino/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%23ffc644'/%3E%3Cpath d='M4 33l2-14h5L9 33zm8 0L16 6h5l-4 27zm8 0 3-21h5l-3 21zm8 0 1.5-10h5L33 33z' fill='%23191818'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1c191a">
+<meta property="og:title" content="Сутки у Тарантино">
+<meta property="og:site_name" content="Баловаться с датой">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://buhaautilla.github.io/data-play/tarantino/">
+<meta property="og:description" content="От черничных оладий до огнемёта. Интерактивные часы по десяти фильмам Квентина Тарантино.">
+<style>*{box-sizing:border-box}
+:root{--ink:#1b191a;--paper:#f7f0df;--butter:#fffaf0;--line:#c9bfab;--muted:#605749;--hot:#ad321b;--yellow:#ffca48;--mono:"Courier New",monospace;--serif:Georgia,"Times New Roman",serif;--round:4px}
+html{scroll-behavior:smooth;scroll-padding-top:15px}
+body{margin:0;font:17px/1.47 Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);overflow-wrap:break-word}
+h1,h2,h3,h4,p,figure{margin:0}
+button,a,select,input,summary{touch-action:manipulation}
+button,a{color:inherit}button,select{font:inherit;cursor:pointer;color:inherit;background:none;padding:0;border:0}button{text-align:inherit}a{ text-underline-offset:.2em}a:hover,summary:hover{color:var(--hot)}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #009eac;outline-offset:4px}
+button[disabled]{cursor:default;opacity:.55}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.frame{width:min(88%,1220px);margin-inline:auto}
+.icon{width:1.25em;height:1.25em;vertical-align:middle;flex:none}
+header,.console{background:var(--ink);color:var(--paper)}
+.head,.line,.timebar,.tip,.summaryline,footer,.underlinks,.switchers,.head nav,.filters,.chek,.brand,.cakebtn,.timeinfo,.eyebrow,.facts,.switch,.switch button,.chapter,.inline,.hintbar,.scorehead,.topline,.resulthead{display:flex;align-items:center}
+.head,.line,.timebar,.tip,.summaryline,footer,.underlinks,.hintbar,.scorehead,.topline,.resulthead{justify-content:space-between}
+.head{min-height:68px;gap:20px}
+.head a{text-decoration:none}
+.brand{font:700 24px/1.1 var(--serif);gap:10px;letter-spacing:-1px;white-space:nowrap}
+.brand i{display:flex;gap:3px;height:23px;align-items:end;transform:skew(-10deg);margin-left:2px}
+.brand b{height:55%;width:5px;background:var(--yellow)}.brand b:nth-child(2){height:100%}.brand b:nth-child(3){height:78%}.brand b:nth-child(4){height:35%}
+nav{gap:clamp(15px,2.4vw,39px);font-weight:600;font-size:14px}
+.cakebtn{color:var(--yellow);font-size:14px;font-weight:700;gap:9px}.cakebtn svg,.underlinks svg{width:26px;height:23px}
+.head a:hover,.cakebtn:hover,.underlinks button:hover,.inline:hover{color:#f26b44}
+.sky{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,var(--zenith),var(--sky) 54%,var(--horizon) 89%);color:var(--title)}
+.vista{max-width:1550px;position:relative;aspect-ratio:1440/458;margin:auto}
+#view{position:absolute;bottom:0;right:0;width:59.72%;overflow:visible;pointer-events:none}
+.sky:after,.objectart:after,.berryart:after{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 155 155' width='155' height='155' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.66' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.66' d='M0 0h155v155H0z'/%3E%3C/svg%3E");opacity:.52;mix-blend-mode:overlay}
+.titles{position:absolute;inset:11% 0 auto 6%;width:44%}
+.eyebrow,.chapter,.facts,.issue,.timeinfo b,.warn,.mono,.kind,.proof strong,.clocktag,.pic,.seq,.listnr,.smallfont,.statnum,.badge,.duo .switchers span,.pairtitle,.stamp{font:700 13px/1.2 var(--mono);letter-spacing:1.15px;text-transform:uppercase}
+.eyebrow,.facts{gap:14px}.eyebrow i{width:30px;background:currentColor;height:2px}.issue{color:var(--paper);background:#241d1b;padding:5px 10px;border:1px solid var(--title);transform:rotate(-3deg)}
+h1{margin:3.4% 0 2.2% -1.3%;line-height:0;width:98.5%}h1 svg{width:100%;overflow:visible}
+.facts{font-size:clamp(13px,1.1vw,18px);letter-spacing:.6px}.facts i{color:var(--shade);font-size:22px;line-height:1;font-style:normal}
+.console{position:relative}.console>.frame{padding:21px 0 20px}
+.timeinfo{gap:19px;min-height:54px}
+#timeofday{font:800 clamp(47px,4.3vw,62px)/1 Arial,sans-serif;letter-spacing:-.06em;color:var(--yellow);font-variant-numeric:tabular-nums}
+.clockcaption{display:grid;gap:4px}.timeinfo b{font-size:14px;letter-spacing:1.6px}.clockcaption>span{font-size:14px;color:#cdcabf}
+.switch{gap:2px;background:#2f2c2d;border-radius:6px;padding:4px;border:1px solid #514c4b}
+.switch button{padding:10px 18px;gap:8px;font-size:15px;font-weight:bold;justify-content:center;white-space:nowrap;border-radius:3px}
+.switch button:hover{background:#494540}.switch button[aria-pressed=true]{background:var(--yellow);color:#201b12}
+#axis{position:relative;height:72px;margin:11px 16px 2px;--pos:34.7826%}
+#ticks,#tickLabels,.scale,#slider{position:absolute;left:0;width:100%}
+#ticks{top:2px;bottom:32px}#ticks i{position:absolute;bottom:0;width:1px;height:16px;background:#686265}#ticks i.major{height:26px;background:#a79d8d}#ticks i.on{background:var(--yellow);height:30px;width:2px}
+.scale{height:5px;top:32px;background:linear-gradient(90deg,#8e77c0,#908dde 17%,#fc9c50 26%,#ffcc4e 37%,#ffdc5d 64%,#fc833c 75%,#bc5570 83%,#8984df);border-radius:15px}
+#slider{appearance:none;-webkit-appearance:none;top:12px;left:-15px;width:calc(100% + 30px);height:45px;color:transparent;background:transparent;margin:0;cursor:ew-resize;z-index:2;touch-action:pan-y}
+#slider::-webkit-slider-runnable-track{height:6px;background:transparent}
+#slider::-moz-range-track{height:6px;background:transparent}
+#slider::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:30px;height:30px;border-radius:50%;border:5px solid #fff6d7;background:#e74526;box-shadow:0 0 0 3px #291f1e;margin-top:-12px}
+#slider::-moz-range-thumb{width:20px;height:20px;border-radius:50%;border:5px solid #fff6d7;background:#e74526;box-shadow:0 0 0 3px #291f1e}
+#slider:active{cursor:grabbing}#tickLabels{top:52px;color:#cac2b8;font:700 12px var(--mono)}
+#tickLabels span{position:absolute;transform:translateX(-50%)}#tickLabels span.on{color:var(--yellow)}
+.tip{font-size:13px;color:#c6bfb2;gap:24px;margin-top:9px}.tip strong{color:#f7f0df}.warn{letter-spacing:1px;font-size:11px;border:1px solid #736b5f;border-radius:3px;white-space:nowrap;padding:5px 8px}
+.section{padding:clamp(43px,5.3vw,82px) 0}
+.chapter{gap:10px;color:var(--hot);margin-bottom:13px;letter-spacing:1.5px}
+.chapter b{color:var(--butter);background:var(--hot);padding:4px 7px;border-radius:2px}
+h2,h3{font-family:var(--serif);line-height:1.02;letter-spacing:-.048em;text-wrap:balance}
+h2{font-size:clamp(44px,4.5vw,69px)}
+h2 small{font:bold .48em var(--mono);vertical-align:top;color:var(--hot);letter-spacing:-.05em}
+h3{font-size:clamp(32px,3.2vw,51px)}
+.rowhead,.summaryline,.filters{gap:21px;flex-wrap:wrap}
+.filters{font-size:14px}.chek{cursor:pointer;gap:7px;font-weight:600}
+.chek input{margin:0;accent-color:var(--hot);width:18px;height:18px;cursor:pointer}
+.pick{display:block;position:relative;min-width:0;max-width:100%;font-weight:700;font-size:15px}
+.pick:after{content:"";position:absolute;top:calc(50% - 6px);right:18px;width:8px;height:8px;transform:rotate(45deg);border-right:2px solid;border-bottom:2px solid;pointer-events:none}
+select{border:1px solid currentColor;border-radius:var(--round);font-weight:bold;padding:12px 42px 12px 15px;appearance:none;max-width:100%;width:100%;min-width:min(258px,100%);text-overflow:ellipsis}
+select:hover{background:#fff7e61a}option{color:#191919;background:white}
+.hint{font-size:14px;color:var(--muted);margin:14px 0 23px}
+.focus{border-block:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr)}
+.scene{padding:32px 6% 32px 0;min-height:375px;display:flex;flex-direction:column;position:relative}
+.clocktag{color:var(--hot);font-size:14px}.clocktag svg{margin-right:7px}
+.kind,.pic{font-size:12px;letter-spacing:1px}
+.scene .pic{margin:35px 0 9px;color:var(--muted)}.scene h3{margin-bottom:14px}
+.who{font-size:16px;font-weight:700;color:var(--hot);margin-bottom:8px}
+.text{max-width:57ch;line-height:1.48;font-size:18px}
+.proof{font-size:14px;color:var(--muted);margin-top:auto;padding-top:25px}
+.proof a{font-weight:700;color:var(--hot);margin-left:6px;white-space:nowrap}
+.inline{font-weight:700;color:var(--hot);text-decoration:underline;text-underline-offset:4px;margin-top:19px;font-size:15px}
+.queue{border-left:1px solid var(--line);min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+.scrollset{overflow:auto;max-height:371px;scrollbar-color:var(--hot) var(--paper)}
+.q{display:grid;width:100%;grid-template-columns:116px 1fr;align-items:center;padding:15px 20px;gap:12px;border-bottom:1px solid var(--line);min-height:80px;line-height:1.23}
+.q b{display:block;font-size:16px}.q .qfilm{font-size:13px;color:var(--muted);display:block;margin-top:5px}
+.q .qt{font:bold 13px/1.3 var(--mono);color:var(--hot)}
+.q:hover,.filmchoice:hover,.poplist button:hover{background:#eaddc3}
+.q[aria-pressed=true]{background:#ffdf8a;border-left:4px solid var(--ink);padding-left:16px}
+.q[aria-pressed=true] .qfilm,.q[aria-pressed=true] .qt{color:#493121}
+.q:focus-visible,.barsrow:focus-visible,.filmchoice:focus-visible{outline-offset:-3px}
+.switchers{gap:15px}.switchers button{font-size:25px;line-height:1;padding:8px 13px;border:1px solid currentColor;border-radius:3px}
+.switchers button:not(:disabled):hover{color:#161615;background:var(--yellow);border-color:var(--yellow)}
+.queue .switchers{padding:10px 22px;justify-content:space-between;border-top:1px solid var(--line)}
+.switchers span{font:bold 14px var(--mono)}
+.empty{grid-column:1/-1;padding:52px 0}.empty h3{margin-bottom:10px}
+.underlinks{gap:22px;font-size:15px;font-weight:bold;margin-top:19px}
+.underlinks button{color:var(--hot)}.underlinks svg{margin-right:6px}
+.underlinks a{white-space:nowrap}
+.compare{background:#201e24;color:#fff6e0;--day:#ffc450;--nt:#b5acff;--line:#504b4f}
+.compare .chapter,.compare .hint{color:#d2c8b6}.compare .chapter b{color:var(--ink);background:var(--yellow)}
+.summaryline{margin:23px 0 32px}.summaryline p{max-width:60ch;font-size:18px}
+.chart{border-block:1px solid #6c6566;padding:20px 0}
+.chart figcaption,.barsrow{display:grid;grid-template-columns:1fr 22% 1fr;align-items:center;gap:0;width:100%}
+.chart figcaption{font-weight:700;padding-bottom:17px}
+.chart figcaption span:first-child{text-align:right;color:var(--day)}
+.chart figcaption span:last-child{color:var(--nt)}.chart figcaption small{font:13px var(--mono);text-align:center;color:#d6cfc4}
+.chart figcaption svg{margin-right:6px}
+.barsrow{padding:10px 0;font-size:16px}.barsrow+button{border-top:1px solid #ffffff10}
+.barsrow:hover{background:#ffffff0e}.barsrow:hover b{text-decoration:underline;text-underline-offset:3px}
+.barsrow b{text-align:center;font-size:15px;padding:0 5px}
+.barline{display:flex;gap:10px;align-items:center;color:var(--day);min-width:0}
+.barline:last-child{flex-direction:row-reverse;color:var(--nt)}
+.barline i{display:flex;flex:1;background:#ffffff0c;height:15px;justify-content:end}
+.barline:last-child i{justify-content:start}.barline em{display:block;background:currentColor}
+.statnum{text-align:right;font-size:16px;letter-spacing:-.5px;min-width:42px}.barline:last-child .statnum{text-align:left}
+#chartNote{margin:16px 0 52px;max-width:80ch}
+.pairhead{gap:10px}.duo .chapter{color:var(--yellow)}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:24px}
+.paircard{display:flex;flex-direction:column;align-items:flex-start;padding:25px 29px 30px;background:var(--day);color:#242028;line-height:1.38}
+.paircard+button{background:var(--nt)}.paircard:hover{filter:brightness(1.07)}
+.pairtitle{display:flex;justify-content:space-between;align-items:center;width:100%;margin-bottom:17px}
+.paircard strong{font:bold 26px/1.07 var(--serif);letter-spacing:-.7px;margin-bottom:12px}
+#duotext{font:italic 23px/1.38 var(--serif);max-width:73ch;margin-top:21px}
+.short{margin:20px 0 34px;max-width:65ch;font-size:18px}.short a{color:var(--hot);white-space:nowrap}
+.cabinet{display:grid;grid-template-columns:.84fr 1.16fr;border-block:2px solid;align-items:stretch}
+#filmList{border-right:1px solid var(--line)}
+.filmchoice{display:grid;grid-template-columns:53px 1fr auto;align-items:center;padding:14px;width:100%;gap:8px;font-weight:bold;min-height:56px;line-height:1.18}
+.filmchoice+.filmchoice{border-top:1px solid var(--line)}
+.filmchoice small{font:700 13px var(--mono);opacity:.78}
+.filmchoice[aria-pressed=true]{background:var(--ink);color:var(--yellow)}
+#clue{padding:20px 0 24px 6%;display:flex;flex-direction:column;justify-content:center}
+.objectart,.berryart{position:relative;overflow:hidden;background:#f0b537;isolation:isolate}
+.objectart{display:flex;align-items:center;justify-content:center;min-height:175px;background:repeating-linear-gradient(115deg,#0000 0 4px,#00000008 4px 5px),#ffca54;margin:0 0 23px}
+.objectart svg{width:54%;height:170px;max-width:300px;transform:rotate(-7deg)}
+.objectart .seq{position:absolute;top:14px;left:17px;color:#3b271d}
+.badge{color:var(--hot);letter-spacing:1px}.resulthead{gap:12px;flex-wrap:wrap}
+#clue h3{font-size:clamp(31px,2.9vw,44px);margin:12px 0}
+#clue p+p{margin-top:12px}#clue .why{font-size:16px;color:var(--muted)}
+.cluefoot{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+#method{border-block:2px solid}summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;font:700 clamp(24px,2.2vw,35px)/1.16 var(--serif);letter-spacing:-.04em;padding:22px 0}
+summary:after{content:'+';font:32px Arial}details[open] summary:after{content:'−'}summary::-webkit-details-marker{display:none}
+.notes{max-width:760px;margin:0 auto 38px}.notes h3{font-size:30px;margin:28px 0 15px}
+.notes p+p{margin-top:13px}.notes a,.popup a{color:var(--hot);font-weight:700}
+.notes li{margin-bottom:12px}.notes li a{font-size:14px;white-space:nowrap}
+#download{display:inline-block;color:var(--paper);background:var(--ink);padding:13px 17px;text-decoration:none;margin-top:9px}
+footer{font-size:15px;font-weight:700;padding:31px 0 45px;gap:18px}
+dialog{color:var(--ink);background:var(--paper);padding:0;border:0;border-radius:4px;width:min(610px,92vw);max-height:90dvh}
+dialog::backdrop{background:rgba(19,13,12,.78)}
+.popup{padding:34px;position:relative}#close{position:absolute;top:13px;right:14px;background:var(--ink);color:white;border:1px solid var(--paper);width:42px;height:42px;line-height:34px;font-size:29px;text-align:center;border-radius:50%;z-index:2}
+.popup h3{margin-bottom:16px;padding-right:21px}.popup p+p{margin-top:15px}
+.popup .chapter{margin-right:28px}.poplist button{border-top:1px solid var(--line);display:block;width:100%;padding:11px 3px;font-weight:bold}
+.poplist small{display:block;color:var(--muted);font-weight:400}
+.berryart{margin:-34px -34px 25px;text-align:center;background:#ffc04e}
+.berryart svg{height:194px;width:88%;display:block;margin:auto}
+@media(min-width:1551px){.vista{max-width:none;aspect-ratio:auto;height:493px}.titles{width:670px;left:calc(50% - 610px)}#view{width:916px;right:calc(50% - 775px)}.sky:before{content:'';position:absolute;bottom:0;left:0;right:0;height:43px;background:var(--road)}}
+@media(max-width:1040px){.head{gap:12px}.frame{width:91%}.head nav{gap:14px;font-size:13px}.brand{font-size:21px}.cakebtn{font-size:13px}.titles{left:4.5%;top:8%}.timeinfo{gap:13px}.switch button{padding:9px 13px}.q{grid-template-columns:93px 1fr;gap:9px;padding:14px 13px}.q[aria-pressed=true]{padding-left:9px}.scene .pic{margin-top:24px}.summaryline p{max-width:50vw}.filmchoice{font-size:15px;grid-template-columns:42px 1fr auto;padding-inline:11px}.facts{gap:10px}.eyebrow{font-size:12px}.head{min-height:60px}}
+@media(max-width:870px){.head{flex-wrap:wrap;gap:10px 0;padding:15px 0}.head nav{order:3;width:100%;justify-content:space-between;border-top:1px solid #484143;padding-top:10px}.titles{top:9%}.eyebrow{gap:9px;font-size:11px}.issue{font-size:11px;padding:4px 7px}.facts{font-size:12px;gap:7px;letter-spacing:0}.facts i{font-size:17px}.summaryline{align-items:start}.filters{gap:14px}.rowhead{gap:16px}.q{grid-template-columns:1fr;gap:4px;padding-block:12px}.q .qfilm{margin-top:3px}.scrollset{max-height:415px}.picker{min-width:0}.switchers{gap:10px}.scene .pic,.kind{font-size:11px}.barsrow b{font-size:13px}.ticket{font-size:14px}.chart figcaption,.barsrow{grid-template-columns:1fr 25% 1fr}.filmchoice{font-size:14px}.paircard{font-size:16px;padding:22px}.topline{align-items:flex-start;gap:12px}.scene .kind{text-align:right}}
+@media(max-width:720px){
+.frame{width:89%}.head{padding:14px 0 12px;gap:13px}.head nav{font-size:13px;gap:7px}.brand{font-size:21px;gap:8px}.brand i{height:20px}.brand b{width:4px}.cakebtn span{font-size:0}.cakebtn span:after{content:'Оладьи?';font-size:13px}.cakebtn{gap:5px}
+.vista{aspect-ratio:auto;padding-top:6%;display:flex;flex-direction:column}.titles{position:relative;inset:auto;width:82%;align-self:start;margin:0 0 0 6%}.facts{gap:10px;font-size:clamp(12px,3.4vw,16px)}.eyebrow{font-size:12px}
+#view{position:relative;width:101%;align-self:flex-end;inset:auto;margin-top:-1%;margin-right:-1%}h1{width:99%;margin:4% 0 3% -1.5%}
+.console>.frame{padding:18px 0}.timebar{align-items:stretch;flex-direction:column;gap:16px}.timeinfo{justify-content:space-between;min-height:42px}.clockcaption{text-align:right}.clockcaption>span{font-size:13px}.switch button{padding:9px 12px;font-size:14px}.mode button{flex:1;padding:10px 4px;gap:5px}.mode .icon{width:16px;height:16px}.tip{font-size:13px;display:block;margin:6px auto 0}.warn{display:none}#tickLabels .minor{display:none}#axis{margin-top:8px;height:69px}
+.focus{grid-template-columns:minmax(0,1fr)}.queue{border-left:none;border-top:1px solid var(--ink);display:flex}.queue .switchers{order:-1;border-block:0 1px;border-bottom:1px solid var(--line);padding-inline:0}.scrollset{max-height:255px}.q{grid-template-columns:88px 1fr;gap:8px}.q b{font-size:15px}.scene{min-height:0;padding:23px 0}.scene .pic{margin:23px 0 9px}.text{font-size:17px}
+.filters,.pick,.summaryline p{width:100%;max-width:none}.filters{flex-direction:column-reverse;align-items:start}.underlinks{font-size:14px;gap:10px}.underlinks svg{display:none}.underlinks span{display:none}
+.summaryline p{font-size:16px}.chart figcaption,.barsrow{grid-template-columns:minmax(0,1fr) 29% minmax(0,1fr)}.chart figcaption{font-size:14px}.chart figcaption svg{width:16px;margin-right:3px}.chart figcaption small{font-size:11px}.barline{gap:4px}.statnum{font-size:13px;min-width:30px}.barline i{height:11px}.barsrow b{font-size:12px}.barsrow{min-height:51px}.pairhead{align-items:start;flex-wrap:wrap;gap:15px}#pair{grid-template-columns:1fr;gap:4px;margin-top:16px}#duotext{font-size:20px}
+.cabinet{grid-template-columns:1fr}.filmchoice{min-width:126px;width:auto;flex:1 0 auto;display:flex;min-height:47px;gap:8px;white-space:nowrap;padding:9px 13px}.filmchoice+.filmchoice{border:0;border-left:1px solid var(--line)}.filmchoice span:last-child{display:none}#filmList{display:flex;overflow-x:auto;border:0;border-bottom:1px solid var(--line);scrollbar-color:var(--hot) var(--paper);scrollbar-width:thin}
+#clue{padding:20px 0 26px;min-width:0}.objectart svg{width:68%;height:150px}.objectart{min-height:164px}.objectart .seq{font-size:11px;left:12px;top:10px}.cluefoot{gap:0 17px}.hint{font-size:14px}.chapter{font-size:11px;letter-spacing:1px}.popup{padding:24px}.berryart{margin:-24px -24px 20px}.berryart svg{height:163px}
+footer{font-size:14px}footer a:last-child{white-space:nowrap}
+}
+@media(max-width:405px){.brand{font-size:19px}.brand i{gap:2px}.head nav{font-size:12px}.cakebtn svg{width:21px}.chart figcaption,.barsrow{grid-template-columns:1fr 31% 1fr}.chart figcaption svg{display:none}.switchers{gap:9px}.filters{font-size:13px}.facts{gap:7px;font-size:12px}h2{font-size:38px}h3{font-size:30px}.eyebrow{font-size:11px}.head{gap:10px}#timeofday{font-size:41px}.mode button{font-size:13px}.statnum{min-width:27px}.underlinks{font-size:13px}}
+@media(max-width:350px){.cakebtn span{display:none}.head nav{gap:4px;font-size:11px}.facts{font-size:11px;gap:6px}.mode button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor" stroke="none"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1m0-15.6-2.1 2.1M6.3 17.7l-2.1 2.1" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path fill="currentColor" d="M11 1a11 11 0 1 0 12 13A9 9 0 0 1 11 1ZM18 1l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/></symbol>
+<symbol id="berry" viewBox="0 0 36 28"><g stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M2 21q16 9 32 0M4 16q14 9 28 0M5 12q13 8 26 0M5 10C5 3 31 3 31 10Q19 18 5 10Z"/><circle cx="13" cy="6" r="3" fill="currentColor"/><circle cx="21" cy="8" r="2" fill="currentColor"/></g></symbol>
+</defs></svg>
+<header><div class="frame head">
+<a class="brand" href="../" aria-label="Баловаться с датой. Выпуск 01"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>Баловаться с датой</a>
+<nav><a href="#scenes">Сцены</a><a href="#compare">День и ночь</a><a href="#things">Макгаффины</a><a href="#method" id="how">Метод</a></nav>
+<button class="cakebtn" data-cake><svg class="icon" aria-hidden="true"><use href="#berry"/></svg><span>Кто просил оладьи?</span></button>
+</div></header>
+<main>
+<section id="time" aria-label="Выбор времени">
+<div class="sky"><div class="vista">
+<svg id="view" aria-hidden="true" viewBox="0 0 860 450" xmlns="http://www.w3.org/2000/svg"></svg>
+<div class="titles">
+<div class="eyebrow"><span class="issue">№ 02</span> Кино <i></i> Статистика</div>
+<h1><span class="sr">Сутки у Тарантино</span><svg id="logotype" viewBox="0 0 610 235" aria-hidden="true"></svg></h1>
+<div class="facts">10 фильмов <i>✶</i> 64 эпизода <i>✶</i> 24 часа</div>
+</div></div></div>
+<div class="console"><div class="frame">
+<div class="timebar"><div class="timeinfo"><span id="timeofday">08:00</span><div class="clockcaption"><b id="period">Утро</b><span id="timehint">С 08:00 до 08:59</span></div></div>
+<div class="switch mode" role="group" aria-label="Интервал просмотра">
+<button data-mode="hour" aria-pressed="true">Час</button>
+<button data-mode="day" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#sun"/></svg>День</button>
+<button data-mode="night" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg>Ночь</button>
+<button data-mode="all" aria-pressed="false">Сутки</button>
+</div>
+</div>
+<div id="axis">
+<div id="ticks" aria-hidden="true"></div>
+<div class="scale"></div>
+<input type="range" aria-label="Час действия. От полуночи до 23 часов" min="0" max="23" step="1" value="8" id="slider">
+<div id="tickLabels" aria-hidden="true"></div></div>
+<div class="tip"><span><strong>Передвиньте ползунок.</strong> Если известна только часть суток, эпизод виден во всех подходящих часах.</span><span class="warn">Есть спойлеры</span></div>
+</div></div></section>
+<noscript>Для работы часов включите JavaScript в браузере.</noscript>
+<section class="frame section" id="scenes">
+<div class="chapter"><b>01</b> От рассвета до заката и обратно</div>
+<div class="line rowhead"><h2>В кадре <small id="count"></small></h2>
+<div class="filters"><label class="chek"><input id="exact" type="checkbox">С упоминанием времени</label><label class="pick"><span class="sr">Фильм для сцен и сравнения</span><select id="movie"></select></label></div></div>
+<div id="rangeinfo" class="hint" aria-live="polite"></div>
+<div id="focus" class="focus"></div>
+<div class="underlinks"><button data-cake><svg class="icon" aria-hidden="true"><use href="#berry"/></svg> Кто просил черничные оладьи? <span>↗</span></button><a href="#time">К ползунку ↑</a></div>
+</section>
+<section id="compare" class="compare"><div class="frame section">
+<div class="chapter"><b>02</b> Поведение героев</div>
+<div class="line rowhead"><h2>Днём и ночью</h2><div class="switch stats" role="group" aria-label="Единицы графика"><button data-stat="pct" aria-pressed="true">Доли</button><button data-stat="num" aria-pressed="false">Эпизоды</button></div></div>
+<div class="summaryline"><p id="analysis"></p><label class="pick"><span class="sr">Фильм для сравнения и сцен</span><select id="compareFilm"></select></label></div>
+<figure class="chart"><figcaption id="barsHead"></figcaption><div id="bars"></div></figure>
+<p class="hint" id="chartNote">Здесь сравниваются полные день и ночь в выбранном фильме или во всей подборке. На график влияет только выбор фильма. Нажмите на строку, чтобы увидеть эпизоды.</p>
+<div class="duo">
+<div class="line pairhead"><div><div class="chapter">Два эпизода с одним героем</div><h3 id="person"></h3></div><div class="switchers"><button id="prev" aria-label="Предыдущий герой">←</button><span id="personpos"></span><button id="next" aria-label="Следующий герой">→</button></div></div>
+<div id="pair"></div><p id="duotext"></p></div>
+</div></section>
+<section id="things" class="section frame">
+<div class="chapter"><b>03</b> По одному кандидату на фильм</div>
+<h2>А где макгаффин?</h2>
+<p class="short">Ради чего герои пускаются в погоню? Мысленно замените предмет другим. Если погоня всё ещё работает, перед вами хороший кандидат. <a href="#method" id="definition">Как мы решали</a></p>
+<div class="cabinet"><div id="filmList" role="group" aria-label="Выберите фильм для разбора"></div><div id="clue" aria-live="polite"></div></div>
+</section>
+<div class="frame footnotes">
+<details id="method"><summary>Как считали и откуда данные</summary><div class="notes">
+<h3>Что показывает ползунок</h3>
+<p>Часы относятся к миру фильма. В один час могут попасть разные годы, города и даже разные дни из одного фильма. Таймкод от начала просмотра здесь не используется.</p>
+<p>Мы вручную выбрали 64 эпизода из десяти полнометражных режиссёрских работ Квентина Тарантино с 1992 по 2019 год. Два тома «Убить Билла» идут отдельно. Антологии, сериалы и фильмы других режиссёров по его сценариям сюда не входят.</p>
+<p><strong>Если часы названы,</strong> эпизод попадает в соответствующий час. «Почти девять» относится к 08:00–08:59. Приблизительные отметки так и подписаны. Фильтр «С упоминанием времени» учитывает и ремарки сценария, и реплики из фильма. В случае расхождения указываем, откуда взято значение.</p>
+<p><strong>Если есть только ремарка или контекст,</strong> для поиска мы условно считаем днём промежуток с 06:00 до 18:00, ночью — остальное. Утро занимает 06:00–12:00, вторая половина дня — 12:00–18:00, вечер — 18:00–22:00, поздняя ночь — 22:00–06:00. Правая граница не включается. Это рабочие интервалы, а не время восхода солнца в конкретном городе. Эпизод с пометой DAY виден во всех двенадцати дневных часах, но в итогах учитывается один раз.</p>
+<h3>Что сравниваем</h3>
+<p>Единица наблюдения — действие героя или группы. В одной длинной сцене могут быть разные решения. Например, на складе Блондин нападает, Оранжевый спасает. Каждому эпизоду мы присвоили одну ведущую категорию. Спасение другого попадает в «Помогают», собственное спасение — в «Выбираются». Долю считаем внутри своей половины суток и округляем до целого процента.</p>
+<p>Выборка авторская. Это повод пересмотреть конкретные сцены, а не оценка частоты насилия во всей фильмографии. Эпизоды с одним героем и макгаффины можно листать отдельно от фильтра времени.</p>
+<h3>Критерий макгаффина</h3>
+<p>Берём узкое значение, связанное с Хичкоком. Персонажи стремятся заполучить нечто, чьи точные свойства зрителю могут быть безразличны. «Локально» означает, что это работает внутри отдельной линии. «Спорно» оставляет место двум трактовкам. «Нет» объясняет, какую другую работу выполняет деталь. Эти оценки — редакционная интерпретация.</p>
+<p><a href="https://www.tcm.com/articles/020933/movie-mac-guffins-3-5-and-3-12" target="_blank" rel="noopener noreferrer">Turner Classic Movies ↗</a> · <a href="https://www.studiobinder.com/blog/what-is-a-macguffin-definition/" target="_blank" rel="noopener noreferrer">StudioBinder о чемоданчике ↗</a></p>
+<h3>Сценарии и расшифровки</h3>
+<p>Сценарные версии могут отличаться от монтажа. В карточке дана опора для времени и ссылка на текст. Для поиска в нём удобнее всего использовать имя героя или место действия.</p>
+<ol id="sources"></ol><a id="download" download="tarantino-64.csv">Скачать данные · 64 строки CSV ↓</a>
+</div></details>
+</div>
+</main>
+<footer class="frame line"><a href="../">← № 01. Питт ест. Касса растёт?</a><a href="#top">Наверх ↑</a></footer>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="popup"><button id="close" aria-label="Закрыть окно">×</button><div id="dialogBody"></div></div></dialog>
+<script>
+const films=[["rd","Бешеные псы","1992","diamonds","Бриллианты","Да","Джо собирает группу ради ограбления ювелирного магазина. Камни прячет мистер Розовый. На складе всех куда больше занимает вопрос, кто их сдал.","Заменим бриллианты на пачку облигаций. Кто предатель, кому верить и на кого навести пистолет, всё ещё придётся решать.","Мистер Оранжевый","rd5","rd2","В баре Фредди продаёт безупречную легенду. На складе он спасает человека ценой собственной маскировки.",["https://imsdb.com/scripts/Reservoir-Dogs.html"]],
+["pf","Криминальное чтиво","1994","case","Чемоданчик Марселласа","Да","Джулс и Винсент должны вернуть кейс боссу. В закусочной Ринго хочет забрать его вместе с кошельками. Джулс готов отдать свои деньги, но кейс остаётся у него.","Мы даже не знаем, что внутри. А вот с часами Бутча такой фокус не пройдёт. Он возвращается за ними именно из-за семейной истории.","Винсент Вега","pf2","pf10","Утром Винсент с напарником приходит за чужим имуществом. Ночью уже сам просит Лэнса спасти Мию. Оба раза он оказывается незваным гостем.",["https://imsdb.com/scripts/Pulp-Fiction.html","https://www.springfieldspringfield.co.uk/movie_script.php?movie=pulp-fiction"]],
+["jb","Джеки Браун","1997","bag","Полмиллиона в пакете","Спорно","Орделл хочет вернуть деньги. Джеки меняет сумки в примерочной, Мелани уносит лишь часть суммы, а Макс забирает оставленное для него.","Механика подмены пережила бы замену денег на драгоценности. Но для Джеки важно, сколько стоит возможность начать новую жизнь.","Джеки Браун","jb2","jb5","Днём Джеки использует примерочную, чтобы все увидели разные версии одной передачи. Ночью достаточно, чтобы Орделл не заметил пистолет.",["https://www.dailyscript.com/scripts/jackiebrown.html","https://www.springfieldspringfield.co.uk/movie_script.php?movie=jackie-brown"]],
+["k1","Убить Билла. Часть 1","2003","sword","Клинок Хаттори Хандзо","Нет","Невеста добивается, чтобы Хандзо нарушил клятву и снова сделал меч. В Токио она пускает его в дело.","Ей нужна встреча с О-Рен. Меч помогает пережить эту встречу. Он служит инструментом, и мастерство изготовителя имеет значение. Во второй части за этим же клинком уже охотятся.","Невеста","k11","k15","В доме Верниты появление ребёнка прерывает поединок. В заснеженном саду у О-Рен и Невесты остаётся время даже на извинение, но бой всё равно продолжается.",["https://www.quentintarantino.de/download/kill_bill_screenplay.pdf"]],
+["k2","Убить Билла. Часть 2","2004","sword","Тот же меч за миллион","Локально","Бадд забирает у Невесты меч и предлагает его Элль за миллион долларов. Элль приезжает с чемоданом денег и весьма недружелюбной змеёй.","Для сделки у трейлера клинок служит приманкой. Для всей истории Беатрикс и Билла он второстепенен. В первой части у меча была другая работа.","Бадд","k21","k24","В темноте Бадд угадывает, откуда появится Невеста. Днём он так занят пересчётом денег, что забывает проверить содержимое чемодана.",["https://www.quentintarantino.de/download/kill_bill_screenplay.pdf"]],
+["dp","Доказательство смерти","2007","car","Белый Dodge Challenger","Локально","Зои мечтает прокатиться на белом Challenger 1970 года, как в «Исчезающей точке». Поэтому подруги разыскивают хозяина и договариваются о пробной поездке.","Машина сводит участниц погони. Но для трюка важны и капот, и скорость. Когда начинается погоня, это уже инструмент.","Каскадёр Майк","dp5","dp2","Ночью Майк выбирает, кто сядет рядом с ним. Днём за рулём другой машины оказывается каскадёрша. Теперь бежать приходится ему.",["https://assets.scriptslug.com/live/pdf/scripts/death-proof-2007.pdf","https://www.springfieldspringfield.co.uk/movie_script.php?movie=death-proof"]],
+["ib","Бесславные ублюдки","2009","film","Плёнка в кинотеатре","Нет","Шошанна и Марсель собираются использовать запас старых копий, чтобы поджечь зал. Премьера сводит в кинотеатре участников двух независимых планов.","У нитратной плёнки есть конкретное свойство. Она прекрасно горит. Без него план придётся переписать. Туфелька Бриджит, в свою очередь, служит уликой.","Ганс Ланда","ib2","ib5","В ресторане он управляет тем, когда Шошанне можно есть. В кинотеатре распоряжается тем, какую туфлю примерит Бриджит. Ритуал вежливости даёт ему власть над чужим телом.",["https://bluecatscreenplay.com/wp-content/uploads/2024/03/Inglourious-Basterds-Script.pdf"]],
+["dj","Джанго освобождённый","2012","paper","Сделка с Кэнди","Нет","Шульц разыгрывает интерес к дорогому бойцу, чтобы попасть на плантацию и выкупить Брумхильду. Стивен замечает, кого на самом деле волнует её судьба.","Покупка бойца служит прикрытием. Для Джанго важна именно Брумхильда. Заменить её любым другим человеком нельзя.","Кинг Шульц","dj2","dj5","Утром Шульц призывает закон на свою сторону, предъявляя бумагу. Вечером документы уже подписаны, но одно требование Кэнди разрушает сделку.",["https://assets.scriptslug.com/live/pdf/scripts/django-unchained-2012.pdf"]],
+["he","Омерзительная восьмёрка","2015","letter","Письмо Линкольна","Нет","Уоррен даёт Руту прочесть якобы личное письмо президента. В финале за текст берётся Мэнникс. Между двумя чтениями подлинность письма успевают разобрать по косточкам.","За письмом никто не охотится. Уоррен использует его как пропуск в доверие. Подпись и личный тон значат здесь почти всё.","Маркиз Уоррен","he2","he5","В дилижансе Уоррен даёт другому человеку поверить в историю. Позже сам разбирает чужую историю, задавая вопросы о хозяйке лавки.",["https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-hateful-eight","https://thescriptsavant.com/movies/The_Hateful_Eight.pdf#page=116"]],
+["ou","Однажды в… Голливуде","2019","flame","Огнемёт Рика","Нет","Сначала огнемёт появляется в истории о съёмках Рика. В финале актёр достаёт его из сарая, когда нападение добирается до бассейна.","Огнемёт никто не разыскивает. Зрителю его заранее показывают, чтобы в финале он сработал. Это чеховское ружьё. Просто очень горячее.","Клифф Бут","ou2","ou7","При свете дня Клифф проверяет, всё ли в порядке со старым знакомым. Около полуночи занят совершенно штатным делом. Нужно выгулять собаку.",["https://www.springfieldspringfield.co.uk/movie_script.php?movie=once-upon-a-time-in-hollywood","https://www.davidbordwell.net/blog/2021/07/10/once-upon-a-time-in-hollywood-again-tarantino-revises-his-fairy-tale/"]]].map(([id,title,year,icon,item,verdict,plot,reason,person,day,night,duo,links])=>({id,title,year,icon,item,verdict,plot,reason,person,day,night,duo,links}));
+const events=[["rd1","am","d","Мистер Розовый","Сколько стоит долить кофе?","Пока остальные скидываются на чай, Розовый требует объяснить, с какой стати надо платить сверх счёта. Последнее слово остаётся за Джо.","Утро в кафе. Первая ремарка сценария."],
+["rd2","dark","r","Мистер Оранжевый","История, которой не было","Фредди рассказывает Джо и его людям байку про туалет, полицейских и полную сумку травы. Именно так он сдаёт экзамен на своего.","Сцена в баре. Вставка про вокзал у рассказчика своя."],
+["rd3","light","c","Мистер Белый","До склада ещё надо доехать","Оранжевый истекает кровью на заднем сиденье. Белый ведёт машину и пытается убедить его, что всё обойдётся.","День в машине после ограбления."],
+["rd4","light","v","Мистер Блондин","Танец на складе","Блондин включает радио и принимается за связанного полицейского. Даже если тот ничего не знает, Блондина это устраивает.","Склад, эпизод вдвоём с пленником."],
+["rd5","light","c","Мистер Оранжевый","Конец легенды","Прежде чем Блондин успевает поджечь пленника, Оранжевый стреляет. Потом говорит спасённому, что сам служит в полиции.","Та же дневная сцена, отдельное решение."],
+["pf1","8","b","Фабьен","Черничные оладьи","Кленовый сироп, яйца, пять сосисок, апельсиновый сок и чёрный кофе. А потом Фабьен собирается взять ещё и кусок пирога. Бутч тем временем разбирает чемодан.","Почти 09:00. Бутч спрашивает время, Фабьен отвечает.","1"],
+["pf2","7","r","Винсент Вега","Слишком рано для визита","Уже у двери квартиры Винсент и Джулс сверяют время. Приходится отойти и ещё немного обсудить массаж ног. За дверью их ждёт чемоданчик.","07:22. Время в разговоре у двери.","1"],
+["pf3","8","d","Джулс и Винсент","Чужие полотенца","У Джимми дома Винсент недоволен обращением. Джулс напоминает, который час, и объясняет, кто кому сейчас делает одолжение.","08:00. Джулс называет час в ванной Джимми.","1"],
+["pf4","9","d","Джулс","Кошелёк можно. Кейс нельзя","В закусочной Джулс разрешает Ринго забрать деньги, если он отпустит заложников и уйдёт без чемоданчика. Решение оставить его в живых стоит дорого.","Около 09:00. Время задано при открытии сцены ограбления в сценарии."],
+["pf5","am","r","Бутч","Поездка за часами","Бутч пробирается в собственную квартиру и проверяет, остались ли там часы. Его вполне могут ждать. Часы отца куда важнее безопасного маршрута из города.","После разговора в мотеле и до намеченного отъезда."],
+["pf6","am","c","Бутч","А оладьи-то достались?","Бутч возвращается на чужом чоппере. Фабьен плачет. Он извиняется и спрашивает про завтрак. С черникой не было. Пришлось взять оладьи на пахте.","Возвращение в мотель после завтрака. Время выводится из последовательности сцен.","1"],
+["pf7","dark","e","Бутч","Такси ждёт за углом","После боя Бутч уходит через окно и уезжает на такси. Эсмеральду больше всего интересует, каково это — убить человека.","Ночная поездка после поединка."],
+["pf8","dark","b","Мия и Винсент","Пять долларов за молочный коктейль","Винсенту нужно лично проверить вкус напитка, который столько стоит. Мия подвигает бокал.","Ресторан Jack Rabbit Slim’s. В сценарии стоит NIGHT."],
+["pf9","dark","b","Мия и Винсент","На танцпол, Винсент","Мия хочет выиграть конкурс твиста. Винсент сначала отказывается, затем снимает обувь.","Ночная сцена в ресторане, после заказа."],
+["pf10","dark","c","Винсент Вега","Укол в гостиной","У Мии передозировка. Винсент привозит её к Лэнсу. Ещё несколько минут назад его занимало, как вежливо закончить свидание.","Ночь в доме Лэнса."],
+["jb1","15","r","Рэй Николет","Репетиция передачи","На парковке аэропорта агент диктует на запись место и время пробной передачи. Джеки удивляется, зачем протоколировать то, что ей обещали разрешить.","15:07. В фильме агент произносит 3:07. В сценарии было 15:00.","1"],
+["jb2","pm","r","Джеки Браун","Две сумки в примерочной","В торговом центре Джеки оставляет Максу большую часть денег. Мелани уходит с пакетом, который должен убедить наблюдателей, что передача состоялась.","Вторая передача в торговом центре Del Amo. После полудня, по ходу операции."],
+["jb3","light","v","Луис","Где ты поставил машину?","Мелани дразнит Луиса на парковке. После нескольких минут поисков машины он достаёт пистолет и стреляет в неё.","Дневная парковка Del Amo."],
+["jb4","dark","d","Орделл Робби","Уговорить влезть в багажник","Бомонт ни за что не хочет ложиться в багажник. Орделл давит на чувство долга и добавляет к предложению ужин.","Ночь у дома Бомонта."],
+["jb5","dark","e","Джеки Браун","Гость просит погасить свет","Джеки понимает, зачем пришёл Орделл. Когда он подходит сзади, выясняется, что у неё есть пистолет. Теперь он готов её выслушать.","Ночь в квартире Джеки."],
+["jb6","23","c","Макс и Джеки","На автоответчике","Джеки приходит домой и слушает сообщение. Макс хотел узнать, как прошла её встреча с агентами. Между звонком и прослушиванием почти три часа.","23:00 на часах в сценарии. Отметка 20:06 относится к звонку Макса."],
+["k11","pm","c","Невеста и Вернита","Домой приехала Никки","Обе убирают ножи за спину. Только что они разнесли полгостиной. Теперь надо сделать вид, что мамина подруга просто зашла в гости.","Возвращение на школьном автобусе. После полудня по контексту."],
+["k12","light","d","Невеста","Суши с особым заказом","В Окинаве Невеста начинает с заказа еды и переходит к настоящей цели визита. Ей нужен меч человека, поклявшегося больше не ковать оружие.","День в суши-баре Хандзо."],
+["k13","dark","v","Элль Драйвер","Медсестра без назначения","Элль переодевается и идёт в палату к Невесте со шприцем. Звонок Билла останавливает её в последний момент.","Ночь в больнице Эль-Пасо."],
+["k14","dark","e","Невеста","Сначала большой палец","На заднем сиденье пикапа Невеста пытается заставить ноги слушаться. Первый противник после комы — собственный большой палец.","Начало тренировки на ночной парковке. К её концу уже светло."],
+["k15","dark","v","Невеста и О-Рен","Извинение в снегу","О-Рен извиняется за насмешку над умением противницы обращаться с мечом. Невеста принимает извинение. Поединок продолжается.","Заснеженный сад ночью."],
+["k21","light","d","Бадд","Миллион наличными","Бадд получает от Элль чемодан и принимается считать пачки. На дне его ждёт кое-что помимо денег.","День в трейлере Бадда."],
+["k22","light","v","Невеста и Элль","Два меча в тесном трейлере","Элль не успевает спокойно уйти с добычей. Невеста врывается в трейлер, где Бадд прятал ещё один меч Хандзо.","День. Сразу после визита Элль."],
+["k23","light","r","Пэй Мэй","Всё, что ты умеешь","Мастер предлагает показать, на что способна ученица. По итогам знакомства под сомнением оказывается почти всё её предыдущее обучение.","День в храме Белого Лотоса."],
+["k24","dark","v","Бадд","Тихая засада","Невеста крадётся к двери трейлера. Бадд ждёт её внутри с ружьём, заряженным каменной солью.","Ночь у трейлера."],
+["k25","dark","e","Невеста","Урок на расстоянии ладони","В гробу не размахнуться. Невеста вспоминает, как Пэй Мэй заставлял её бить по доске с нескольких сантиметров.","Ночное кладбище. Сам урок снят при свете дня."],
+["k26","dark","c","Беатрикс и Билл","Пора укладывать Би-Би","Серьёзный разговор придётся отложить. Сначала маленькой девочке нужно поужинать и посмотреть с мамой кино.","Вечер в доме Билла. Сценарная помета NIGHT."],
+["dp1","am","b","Ким и Ли","Утренняя остановка","У магазина Ким идёт за напитками. Ли интересуется, можно ли уже покупать алкоголь в Теннесси. Их машина тем временем заинтересовала Майка.","Утро у магазина. Эпизод в полной версии фильма."],
+["dp2","dark","d","Каскадёр Майк","Подвезти до дома?","Пэм ищет, на чём уехать из бара. Майк предлагает подвезти. Какая удача, с ним вроде бы безопаснее, чем с остальными.","Ночь у бара в Остине."],
+["dp3","dark","v","Каскадёр Майк","Безопасность со стороны водителя","Пэм слишком поздно узнаёт, какое именно место в каскадёрской машине защищено от удара. Майк резко тормозит.","Ночная поездка из бара."],
+["dp4","light","d","Зои, Ким и Абернати","Машина из любимого кино","Зои нашла в объявлении белый Challenger. Предстоит убедить хозяина отпустить незнакомых девушек на тест-драйв без него.","Днём у дома продавца."],
+["dp5","light","e","Каскадёр Майк","А теперь догоняют его","Ким даёт отпор, и Майк пытается оторваться от белого Challenger. Преследователь впервые по-настоящему боится людей в соседней машине.","Дневная погоня в Теннесси."],
+["dp6","light","v","Зои, Ким и Абернати","Развернуться и дать сдачи","Подруги могли бы просто уехать. Вместо этого они бросаются за Майком, и Зои вооружается металлической трубой.","Дневная погоня со стороны второй машины."],
+["ib1","light","r","Ганс Ланда","Стакан молока","Ланда хвалит молоко, раскладывает бумаги и меняет язык разговора. Так люди под половицами перестают понимать, что он уже знает об их тайнике.","День на молочной ферме."],
+["ib2","pm","r","Ганс Ланда","Подождите сливок","Шошанне подают штрудель. Ланда просит её дождаться сливок и сам решает, когда закончится беседа. Узнал ли он её, мы так и не узнаём.","Париж. По пути в ресторан в сценарии указан ранний день после полудня."],
+["ib3","dark","d","Шошанна и Марсель","Кинотеатр на один вечер","Шошанна предлагает воспользоваться премьерой и объясняет Марселю, зачем им понадобятся старые горючие плёнки.","Ночь в зале кинотеатра после переговоров о премьере."],
+["ib4","dark","r","Арчи Хикокс","Три стакана","Британец заказывает виски жестом. Три пальца убеждают офицера гестапо в том, чего не выдал даже акцент.","Ночь в подвальном баре «Луизиана»."],
+["ib5","dark","r","Ганс Ланда","Туфелька впору","Ланда уводит Бриджит из фойе. Для последней проверки ему нужна туфля, которую он подобрал после перестрелки в таверне.","Ночь премьеры, комната при кинотеатре."],
+["ib6","dark","v","Марсель","Сигнал с экрана","На экране появляется лицо Шошанны. По её сигналу Марсель поджигает приготовленный за экраном запас киноплёнки.","Ночная премьера «Гордости нации»."],
+["dj1","dark","d","Кинг Шульц","Сделка в лесу","Шульц останавливает работорговцев, чтобы найти человека, способного опознать братьев Бриттл. Этим человеком оказывается Джанго.","Ночь в лесу, начало фильма."],
+["dj2","am","r","Кинг Шульц","Доктор в салуне","Шульц наливает пиво и просит вызвать шерифа. После выстрела он предъявляет маршалу документ, объясняющий, почему за шерифа полагалась награда.","Утро в салуне. Сцена начинается утром, к развязке стоит DAY."],
+["dj3","light","v","Джанго","Братья Бриттл","На плантации Беннетта Джанго узнаёт людей, которых искал Шульц, и сам берётся за оружие.","День на плантации Беннетта."],
+["dj4","eve","r","Стивен","За ужином слишком много взглядов","Пока гости говорят о цене бойца, Стивен замечает, как Джанго и Брумхильда смотрят друг на друга. Он отводит Кэнди поговорить с глазу на глаз.","Ужин в Кэндиленде. Вечер по контексту."],
+["dj5","eve","v","Кинг Шульц","Ещё одно условие","Бумаги подписаны. Кэнди настаивает на рукопожатии. Доктор протягивает руку со спрятанным в рукаве пистолетом.","Продолжение ужина в Кэндиленде."],
+["dj6","light","e","Джанго","Предложение конвоирам","Джанго рассказывает конвоирам о якобы лёгкой награде за преступников. Затея срабатывает ровно настолько, чтобы он смог вернуть себе свободу.","Дорога в Миссисипи при свете дня."],
+["he1","am","r","Банда Джоди","До приезда дилижанса","Банда приезжает в лавку Минни раньше Джона Рута. После расправы над хозяевами каждый получает роль для встречи новых гостей.","Глава о четырёх пассажирах прямо возвращает нас к утру."],
+["he2","light","r","Маркиз Уоррен","Почта от президента","Рут просит показать знаменитое письмо. Уоррен даёт ему прочесть послание с подписью Линкольна. На несколько минут между попутчиками возникает доверие.","Светлая часть пути в дилижансе до остановки у Минни."],
+["he3","light","d","Джон Рут","Правила ночлега","Рут подозревает, что среди постояльцев есть сообщник Дейзи. Предлагает Уоррену взаимную страховку и берётся за чужое оружие.","В лавке до ужина и зажигания свечей."],
+["he4","eve","v","Дейзи Домергью","Ещё глоток","Дейзи видела, что сделали с кофе. Она наблюдает, как Рут пьёт его, и молчит. Затем сама стреляет в Рута.","Сумерки за ужином. В сценарии как раз зажигают лампы и свечи.","1"],
+["he5","dark","r","Маркиз Уоррен","Кто приготовил рагу?","Уоррен сопоставляет знакомый вкус рагу с рассказом Боба об отъезде Минни. В его версии событий обнаруживается слишком много дыр.","После отравления кофе, когда в лавке уже горят лампы."],
+["he6","dark","c","Крис Мэнникс","Прочесть до конца","В финале Мэнникс просит у Уоррена письмо. Теперь оба знают, откуда взялся текст, и всё равно дочитывают его вслух.","Финал той же ночи, после признания Уоррена."],
+["ou1","light","b","Шэрон Тейт","Одно место на собственный фильм","Шэрон замечает на афише фильм со своим участием, заходит в кино и слушает, как зрители реагируют на её шутки. Ей самой смешнее всего от чужого смеха.","Дневной сеанс в Вествуде. Порядок сцен в релизной версии."],
+["ou2","light","c","Клифф Бут","Дайте увидеть Джорджа","На ранчо Спана Клифф упорно идёт в дальнюю комнату. Он хочет сам убедиться, что с его старым знакомым всё в порядке.","Дневной визит на ранчо."],
+["ou3","light","c","Труди и Рик","Комплимент на ухо","После удачного дубля маленькая партнёрша шепчет Рику, как здорово он сыграл. Зрителю достаётся редкая сцена, где взрослый актёр едва не плачет от счастья.","Дневные съёмки вестерна «Лансер»."],
+["ou4","20","b","Рик и Клифф","Ужин в Casa Vega","Рик и Клифф садятся ужинать в долине Сан-Фернандо. В это время у Шэрон и её компании свой мексиканский ресторан на другом конце города.","Около 20:30. Рассказчик уточняет время для Рика и Клиффа."],
+["ou5","23","b","Шэрон Тейт","Наконец-то переодеться","Шэрон возвращается из ресторана, некоторое время проводит с друзьями и наконец меняет наряд на домашний. Рассказчик отмечает даже это.","Около 23:10 по словам рассказчика."],
+["ou6","23","e","Рик и Клифф","Кадиллак остался в ресторане","Оба выпили столько, что оставили машину у ресторана. Такси высаживает их перед домом. Бренди радуется возвращению.","После 23:45 по словам рассказчика."],
+["ou7","0","c","Клифф Бут","Бренди пора гулять","Рик запускает блендер. В это же время Клифф пристёгивает поводок к ошейнику Бренди. Они уходят на прогулку по тёмной улице.","Около полуночи по словам рассказчика."],
+["ou8","late","v","Рик Далтон","Съёмочный реквизит","У Рика в бассейне неожиданная гостья. Он достаёт сохранённый после съёмок огнемёт. Сцена, которую мы видели в начале фильма, внезапно понадобилась.","Поздняя ночь. После прогулки Клиффа и возвращения домой."]].map(([id,slot,act,who,name,body,proof,src=0])=>({id,slot,act,who,name,body,proof,src,film:id.slice(0,2)}));
+/* Poster drawn specifically for the 24-hour selector. */
+const $ = id => document.getElementById(id);
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const glyphs={
+'С':'M49 39H29V19Q25 14 21 19V80Q25 85 29 80V58H49V84Q47 100 27 100H21Q1 100 1 82V18Q1 0 23 0H28Q49 0 49 17Z',
+'У':'M0 1H21L26 48L31 1H51L36 83Q33 99 20 99H5V82H12Q17 82 15 74Z',
+'Т':'M0 1H50V19H36V99H14V19H0Z',
+'К':'M1 1H22V41H25L32 1H52L40 47L53 99H31L25 58H22V99H1Z',
+'И':'M1 1H19V50L29 1H50V99H32V49L21 99H1Z',
+'А':'M0 99L12 1H40L53 99H32L31 81H21L20 99ZM22 65H30L26 26Z',
+'Р':'M1 1H31Q49 1 49 20V43Q49 61 30 61H22V99H1ZM22 18V44H26Q30 44 30 39V23Q30 18 26 18Z',
+'Н':'M1 1H22V40H30V1H51V99H30V59H22V99H1Z',
+'О':'M1 17Q1 0 23 0H29Q51 0 51 17V83Q51 100 29 100H23Q1 100 1 83ZM22 20V80Q26 86 30 80V20Q26 14 22 20Z'
+};
+function letters(str,y,sx,sy){let x=0;return '<g transform="translate(0 '+y+') scale('+sx+' '+sy+')">'+Array.from(str,ch=>{if(ch===' '){x+=21;return ''}const path='<path fill-rule="evenodd" transform="translate('+x+')" d="'+glyphs[ch]+'"/>';x+=55;return path}).join('')+'</g>'}
+$('logotype').innerHTML='<defs><g id="typegroup" transform="translate(24 2) skewX(-6)">'+letters('СУТКИ У',0,1.08,1)+letters('ТАРАНТИНО',108,1.17,1.16)+'</g></defs><use href="#typegroup" x="4" y="5" fill="var(--shade)"/><use href="#typegroup" fill="var(--title)"/>';
+function palm(x,y,s,tilt){
+  const fronds=seq(16,i=>{
+    const len=45+15*Math.sin(i*2.41), bend=15+22*Math.abs(Math.cos(i*1.75)),side=i%2?-1:1, angle=-64+Math.floor(i/2)*16;
+    const leaves=seq(22,k=>{let t=.14+k*.036,xx=t*len,yy=-64*t*(1-t)+bend*t*t,ht=4+Math.sin(t*3.14)*(9+4*Math.sin(k*3.8+i));return '<path d="M'+xx.toFixed(1)+' '+(yy-1).toFixed(1)+'l'+(ht*.25).toFixed(1)+' '+ht.toFixed(1)+' -7 -'+(ht+3).toFixed(1)+'Z"/>'});
+    return '<g transform="scale('+side+' 1) rotate('+angle+')"><path d="M0 2Q'+len*.5+' -36 '+len+' '+bend+'Q'+len*.55+' -28 0 3"/>'+leaves+'</g>'
+  });return '<g transform="translate('+x+' '+y+') scale('+s+') rotate('+tilt+')"><path d="M-8 292Q-11 140 -3 0H4Q1 138 14 292Z"/><path d="M-7 4l-6 34 8 -10 1 13 5 -13 6 5 5 -25z"/>'+fronds+'</g>'
+}
+const windows=seq(10,i=>'<g transform="translate('+(i*78)+' 0)"><path d="M0 0h20v49H0Z" fill="#211b24"/><path d="M26 5h39v21H26z" fill="'+(i%3?'var(--windows)':'#25202a')+'"/><path d="M45 5v21M16 24v2" stroke="#27212b" stroke-width="2"/><path d="M-7 -4V49" stroke="#321f21" stroke-width="3"/></g>');
+const sky=seq(60,i=>'<circle cx="'+(22+(37*i*i+127*i)%842)+'" cy="'+(6+(277*i)%220)+'" r="'+(.45+(i%5)*.21)+'" fill="#ffe9bb"/>');
+const stars=seq(11,i=>'<path transform="translate('+(i*13)+' 0)" d="M0 0L2 2L0 4L-2 2Z"/>');
+const burst='<path d="M0 -49L4 -10L24 -23L10 -5L43 0L9 4L21 21L4 9L0 54L-4 9L-23 20L-9 4L-42 0L-9 -5L-20 -24L-4 -11Z"/>';
+function wheel(x){return '<g transform="translate('+x+' 91)"><circle r="32" fill="#141318"/><circle r="25" stroke="#64534b" stroke-width="2" fill="#17151a"/><circle r="19" fill="#c8b598"/><circle r="15" fill="#231e22"/>'+seq(10,i=>'<path transform="rotate('+i*36+')" d="M-1 -16H1L3 -5H-3Z" fill="#a58b72"/>')+'<circle r="7" fill="#f0d5a1"/><circle r="4" fill="#807267"/></g>'}
+$('view').innerHTML=`
+<defs>
+ <linearGradient id="haze" x2="0" y2="1"><stop stop-color="var(--rim)"/><stop offset="1" stop-color="var(--ridge)"/></linearGradient>
+ <linearGradient id="bodywork" x2="0" y2="1"><stop stop-color="var(--bodyLit)"/><stop offset=".45" stop-color="var(--bodyLit)"/><stop offset=".48" stop-color="var(--paint)"/><stop offset="1" stop-color="var(--deep)"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#fff8a2" stop-opacity=".64"/><stop offset="1" stop-color="#fff692" stop-opacity="0"/></radialGradient>
+</defs>
+<g opacity="var(--stars)">${sky}</g>
+<g id="astro">
+ <circle r="181" fill="url(#halo)" opacity="var(--rays)"/><circle r="84" fill="#fff2b1" opacity="var(--rays)"/>
+ <path d="M15 -47A50 50 0 1 0 46 17A48 48 0 0 1 15 -47" fill="#ffe9b6" opacity="var(--stars)"/>
+</g>
+<g fill="var(--cloud)" opacity=".45">
+ <path d="M42 122l153 -9 99 4 34 4-114 -1zM308 67l191 -9 107 2 -116 7Z"/>
+ <path d="M352 149l120 -10 58 3 117 -5 34 9 -116 4zM-40 183l206 -11 191 3 -93 7 -125 -1zM641 102l113 -11 107 4 10 9z"/>
+ <path d="M125 202l96 -7h44l-7 4 -80 4zm330 -8l139 -12 248 2 -92 7 -166 -2z"/>
+</g>
+<path fill="url(#haze)" d="M-910 390L-340 384 -262 369 -146 359 -82 335 -36 342 42 293 82 298 147 264 160 267 202 248 223 255 251 239 268 244 324 218 363 230 388 229 426 245 485 211 522 223 615 175 675 204 703 194 752 210 808 162 909 195V455H-910Z"/>
+<path fill="var(--ridge)" d="M-880 400L-112 385 19 344 50 336 128 287 165 290 222 280 253 262 283 267 314 251 379 284 459 245 522 256 579 232 649 240 706 201 805 226 910 194V421H-880Z"/>
+<g fill="var(--ridge2)">
+ ${seq(55,i=>'<path d="M'+(96+i*11)+' 348v-'+(32+((i*679)%37))+'h'+(7+(i%5)*4)+'V350Z"/>')}
+ ${palm(520,177,.58,-4)}${palm(475,224,.43,5)}${palm(129,249,.38,4)}${palm(240,238,.46,-7)}${palm(387,209,.52,3)}
+</g>
+<g fill="var(--inkSky)">
+ <path d="M-886 402L-348 392 -195 378 -68 375 47 348 217 326 260 332 367 313 437 322 493 288 533 293 674 253 860 246V450H-886Z"/>
+ <g transform="translate(384 269) skewY(-3)">
+   <path fill="var(--motel)" d="M0 0h815v118H0z"/>
+   <g transform="translate(4 6)">${windows}</g><g transform="translate(4 65)">${windows}</g>
+   <path d="M-12 1h810v-6h-810zm0 51h808v6h-808z"/>
+   <path d="M-16 -4h812" stroke="var(--sign)" stroke-width="3"/>
+   <path d="M-3 35H770" stroke="#291e28" stroke-width="3"/>
+   ${seq(60,i=>'<path stroke="#2d1f23" stroke-width="2" d="M'+(i*12)+' 35v19"/>')}
+ </g>
+ ${palm(760,54,1.15,4)}${palm(836,142,.86,-4)}
+ ${palm(121,173,.66,-8)}${palm(191,208,.50,3)}
+ <g stroke="var(--inkSky)" fill="none" stroke-width="1.8">
+  <path d="M45 358V272m-9 9h18m-16 8h16m260 75V204m-15 6h32m-32 9h32"/>
+  <path stroke-width="1.1" d="M-52 318Q0 319 45 280Q157 317 310 210Q519 295 863 144M-42 321Q7 318 47 289Q139 340 323 219Q571 293 864 159"/>
+ </g>
+ <path d="M310 209h7v159h-7zm-266 65H48V368H44z"/>
+</g>
+<g transform="translate(556 77)">
+ <path d="M27 36h14v245H27zm89 0h13v236h-13z" fill="#261b22"/>
+ <path d="M30 49h4v220h-4zm89 0h4v214h-4z" fill="#a35733"/>
+ <g transform="rotate(-7) translate(-74 23)">
+  <path d="M-8 -6L254 2 225 99 -4 107Z" fill="#201a21" transform="translate(-5 7)"/>
+  <path d="M-8 -6L254 2 225 99 -4 107Z" fill="var(--sign)" stroke="#2a1821" stroke-width="5"/>
+  <path d="M2 4L243 10 219 91 4 98Z" fill="#ad2319" stroke="#ffbe64" stroke-width="3"/>
+  <g fill="none" stroke="#551523" stroke-width="11" stroke-linejoin="round" stroke-linecap="square" transform="translate(22 28)">
+   <path id="motelWord" d="M0 49V0L15 23 30 0V49M49 8Q49 0 57 0H66Q74 0 74 8V41Q74 49 66 49H57Q49 49 49 41ZM89 0H119M104 0V49M159 0H136V49H159M136 24H156M177 0V49H197"/>
+   <use href="#motelWord" stroke="var(--neon)" stroke-width="7"/>
+  </g>
+  <g fill="#fff2bd" transform="translate(9 12)">${stars}<g transform="translate(148 1) scale(.53)">${stars}</g></g>
+ </g>
+ <path d="M-48 140l49 -32v16h165v36H1v14z" fill="#231c24" stroke="var(--neon)" stroke-width="3"/>
+ <text x="80" y="150" fill="var(--neon)" font-size="23" letter-spacing="4" font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">VACANCY</text>
+ <path d="M-30 141L-8 128v25Z" fill="var(--sign)"/>
+ <g transform="translate(-55 20) rotate(-12)" fill="#e33923" stroke="#402221" stroke-width="2">${burst}<circle r="10" fill="#ffdd71"/></g>
+</g>
+<path d="M-940 418L860 338V490H-940Z" fill="var(--road)"/>
+<path d="M-900 430L860 345" stroke="var(--paint)" opacity=".65" stroke-width="3"/>
+<path d="M-530 460L880 385 877 391 -480 462M318 450L624 430 608 436 416 450M770 423L865 418V423L724 431Z" fill="var(--street)" opacity=".87"/>
+<g transform="translate(98 298) scale(1.12)">
+ <path d="M-78 121Q68 100 299 94L573 92 363 116 214 121Z" fill="#120f17" opacity=".87"/>
+ <path d="M10 62L34 49 151 37 198 8Q215 -2 284 3L332 7 399 31 463 38 478 50 471 82 452 91 14 96 4 84Z" fill="url(#bodywork)" stroke="#19151b" stroke-width="5"/>
+ <path d="M156 39L209 8 278 6 324 10 385 35Z" fill="#211c23" stroke="#ffe0a2" stroke-width="2.4"/>
+ <path d="M172 37L211 12 245 10 229 36Z" fill="var(--glass)"/>
+ <path d="M251 11L279 10 275 34H234ZM285 10L318 14 354 32 286 33Z" fill="var(--glass)" opacity=".63"/>
+ <path d="M225 35L277 32 276 23h-11l-5 6h-26zm64 0V26h15l4 4 26 -1v5z" fill="#1a151c"/>
+ <path d="M231 39l18 -32m30 0l2 28" stroke="#e0bb8c" stroke-width="2"/>
+ <path d="M10 60L159 41 386 36 449 40 229 46 127 53Z" fill="#ffdc88"/>
+ <path d="M175 45l5 41 100 -3 8 -43M9 73l172 -12 280 -12" stroke="#432022" stroke-width="1.3" fill="none"/>
+ <path d="M264 48h15m13 12L453 51m-159 14 157 -9" stroke="#19171c" stroke-width="3"/>
+ <path d="M12 89L456 76 460 86 16 98Z" fill="#1e181e"/>
+ <path d="M14 94l452 -14" stroke="#d3ad7b" stroke-width="2.3"/>
+ <path d="M358 43l-16 26m23 -26 -16 26" stroke="#382025" stroke-width="4"/>
+ <path d="M6 63L63 60 59 83 4 84Z" fill="#19171b" stroke="#e0c096" stroke-width="2"/>
+ <path d="M11 66l21 -1v12l-22 1zM38 65l17 -1v12l-18 1Z" fill="#ffe193"/>
+ <path d="M4 68l-181 28 162 -11 58 -9v-9z" fill="#ffdda0" opacity="var(--beam)"/>
+ <path d="M4 88l67 -3 -6 7 -60 6Z" fill="#e6bd90" stroke="#18151b" stroke-width="2"/>
+ <path d="M451 47h27v13h-26z" fill="#821318"/><path d="M456 49h18v6h-18z" fill="#ff4e27"/>
+ <path d="M447 79l32 -6v8l-30 5z" fill="#d2b897" stroke="#1d141b" stroke-width="2"/>
+ <path d="M80 94a38 38 0 0 1 76 -2M363 86a37 37 0 0 1 74 -3" fill="#19151b" stroke="#f7bf78" stroke-width="2"/>
+ ${wheel(118)}<g transform="translate(0 -6)">${wheel(400)}</g>
+ <path d="M191 42q-5 -10 -15 -7l-4 7z" fill="#1c171c"/>
+</g>`;
+
+const props={
+diamonds:'<path d="M26 63l39 -40h111l38 40 -94 96Z" fill="#fff7ce"/><path d="M26 63h188M66 23l17 40 37 -40 37 40 19 -40m-93 40 37 96 37 -96" fill="none"/><path d="M26 63l94 96 -37 -96ZM157 63h57L120 159Z"/><path d="M187 119h33m-16 -17v33M31 20v23m-11 -12h22"/>',
+case:'<rect x="88" y="32" width="65" height="41" rx="9" stroke-width="10" fill="none"/><rect x="20" y="55" width="200" height="102" rx="11"/><path d="M21 98H218M54 57v97M184 57v97" stroke="#ffda80"/><path fill="#f4e1af" d="M46 86h17v26H46zM175 86h17v26h-17zM103 92h33v12h-33z"/><path d="M64 38L51 18M174 39l17 -21M125 18V4"/>',
+bag:'<path d="M35 149l13 -102h127l32 22 9 90H66Z"/><path d="M175 47l-8 111M48 47l18 112" stroke="#ffce59"/><path d="M84 69C66 -4 158 -9 146 69" stroke-width="8" fill="none"/><path d="M86 94h57M82 104h65m-48 10h32" stroke="#fff1c4" stroke-width="6"/>',
+sword:'<g transform="rotate(-20 120 95)"><path d="M20 99C114 109 152 104 237 82C196 106 133 120 20 111Z" fill="#fff5d3"/><rect x="6" y="97" width="66" height="16" rx="5"/><path d="M74 85V126" stroke-width="9"/><path d="M17 109l7 -7m5 7 7 -7m6 7 7 -7m6 7 7 -7" stroke="#ffd967" stroke-width="4"/></g><path d="M177 25V59M158 42h38" stroke-width="4"/>',
+car:'<path d="M11 104L29 87 74 80 109 53H162L202 78 225 88 232 122 12 128Z" fill="#fff9d9"/><path d="M84 79l28 -19h22v18Zm57 -19h18l29 17h-47Z"/><path d="M21 95L223 89m-120 -10 2 37 47 -1 4 -36M15 119l213 -5" stroke-width="3" fill="none"/><circle cx="58" cy="122" r="20"/><circle cx="191" cy="122" r="20"/><circle cx="58" cy="122" r="8" fill="#fcf2ce"/><circle cx="191" cy="122" r="8" fill="#fcf2ce"/>',
+film:'<circle cx="104" cy="89" r="72"/><circle cx="104" cy="89" r="10" fill="#ffe8b7"/>'+seq(5,i=>'<circle cx="104" cy="47" r="19" transform="rotate('+72*i+' 104 89)" fill="#ffcb57"/>')+'<path d="M103 158Q153 162 185 148T224 99" stroke-width="8" fill="none"/>',
+paper:'<path d="M69 15h108l12 15v117l-9 15H65l-7 -11V28Z" fill="#fff2bc"/><path d="M75 33h96v13H75Z"/><path d="M78 61h90m-90 11h90m-90 11h90m-90 11h90m-90 11h58" stroke-width="3"/><circle cx="157" cy="129" r="15" fill="#b12b19"/><path d="M78 137l8 -13 6 12 8 -17 4 16 17 -5" fill="none"/>',
+letter:'<rect x="19" y="52" width="201" height="97" rx="3" fill="#fff2bb"/><path d="M20 53L120 125 219 53M20 148l71 -43m128 43 -70 -43" fill="none"/><rect x="168" y="65" width="32" height="28" fill="#c63724"/><circle cx="120" cy="117" r="17" fill="#c63724"/><path d="M44 31h91m21 0h29M80 17h90"/>',
+flame:'<g transform="rotate(-12 110 100)"><rect x="22" y="56" width="26" height="85" rx="10"/><rect x="53" y="56" width="27" height="85" rx="10"/><path d="M36 54V44h31v11M36 141Q54 180 91 149L117 110" fill="none" stroke-width="7"/><path d="M97 88H193v13H106l-9 26 -10 -6 10 -24zm74 -6h20v25h-20z"/><path d="M200 92q10 -14 14 -33l4 22q18 -18 19 13t-38 12Z" fill="#dc4825"/><path d="M24 109h55M24 82h55" stroke="#ffcf5f"/></g>'
+};
+const art=id=>'<svg viewBox="0 0 240 180" aria-hidden="true"><g stroke="#211d1b" stroke-linejoin="round" stroke-width="5" fill="#211d1b">'+props[id]+'</g></svg>';
+const breakfast=`<div class="berryart" aria-hidden="true"><svg viewBox="0 0 360 200"><g stroke="#241c21" stroke-width="3.5" stroke-linejoin="round">
+<ellipse cx="185" cy="160" rx="149" ry="31" stroke="none" fill="#a33419"/><ellipse cx="174" cy="145" rx="154" ry="41" fill="#fff6d3"/><ellipse cx="174" cy="143" rx="129" ry="28" fill="#d5bb81"/>
+${seq(4,i=>'<g transform="translate('+(i%2?3:-3)+' '+(132-i*20)+')"><rect x="73" y="-2" rx="14" width="203" height="30" fill="#f49a33"/><ellipse cx="174" cy="1" rx="100" ry="23" fill="#ffd67e"/></g>')}
+<path d="M94 75Q117 57 139 65T194 59L243 70Q266 79 244 103V123C244 132 227 132 227 123V97Q224 86 207 93Q192 96 192 113V144C192 157 174 157 174 144V111Q174 98 153 98Q135 96 136 111V118Q126 133 119 118L119 94Z" fill="#d4501c"/>
+<path d="M148 50l32 -11 38 12v13l-36 12 -34 -12Z" fill="#fff1a1"/><path d="M148 51l34 11 36 -11m-36 11v14" fill="none"/>
+${[[135,54],[233,58],[221,42],[253,150],[282,125],[99,62],[77,131],[119,39],[59,153]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="12" fill="#454579"/><circle cx="'+(x-4)+'" cy="'+(y-4)+'" r="3" fill="#ebe4ee" stroke="none"/>').join('')}</g></svg></div>`;
+
+const icon=id=>'<svg class="icon" aria-hidden="true"><use href="#'+id+'"/></svg>';
+const pad=n=>String(n).padStart(2,'0');
+const root=document.documentElement;
+const palettes=[
+['#11142d','#383667','#c36366','#fff0c9','#df4934','#d1797e','#c16673','#5c456f','#332c52','#16162c','#684351','#ffc36b','#ff4829','#fff69c','#e3694d','#8d302f','#451f39','#515879','#211e35','#c38766'],
+['#ed865c','#ffb758','#f7793e','#211b1b','#d64a25','#ffe386','#fb9852','#bd5742','#803b36','#281c26','#b85438','#ffc768','#ef3d24','#fff197','#fb6340','#c82419','#5c2324','#918583','#251c25','#e4a555'],
+['#ffd376','#ffbe4e','#f98539','#1e1a1b','#df5024','#fff1c2','#f78a42','#c66042','#923d30','#291e20','#df7441','#ffc972','#ff5528','#ffec94','#fd6c37','#c92819','#6e231e','#71908d','#291f22','#f6b650'],
+['#77c1c3','#f9d78d','#ffad56','#14222b','#d75229','#fff4cb','#eba55d','#b26843','#755044','#21202a','#d67946','#e8ba77','#ff5e29','#fff29b','#fc7344','#c1281b','#70272a','#83b5bd','#282327','#e8c16c'],
+['#eb7350','#ff9452','#fb5340','#231b24','#ffcc48','#ffb457','#ed6652','#b74650','#743549','#251d29','#ba5949','#ffc769','#ff552c','#fff485','#ef7840','#b4221a','#5a2034','#b48475','#341f28','#f99041'],
+['#282044','#893869','#f56b5b','#fff4c7','#d53927','#b66070','#d75658','#853852','#522b54','#21172e','#733646','#ffbb61','#ff4c28','#fff5ab','#e46742','#8c232c','#511d2c','#9c6281','#221932','#ce7c53']
+];
+function paint(h){
+ const phase=h<5||h>20?0:h<7?1:h<11?2:h<16?3:h<18?4:5;
+ const isNight=h<6||h>=18;
+ 'zenith sky horizon title shade cloud rim ridge ridge2 inkSky motel windows sign neon bodyLit paint deep glass road street'.split(' ').forEach((key,i)=>root.style.setProperty('--'+key,palettes[phase][i]));
+ root.style.setProperty('--stars',isNight?1:0);
+ root.style.setProperty('--rays',isNight?0:1);
+ root.style.setProperty('--beam',isNight ? .53 : 0);
+ const t=((h+(isNight?6:-6)+24)%24)/11;
+ $('astro').setAttribute('transform','translate('+(205+215*t)+' '+(221-117*Math.sin(t*Math.PI))+')');
+}
+const acts={b:'Едят и отдыхают',c:'Помогают',d:'Договариваются',r:'Проверяют и хитрят',v:'Нападают',e:'Выбираются'};
+const bands={light:['День',6,18],dark:['Ночь',18,6],am:['Утро',6,12],pm:['После полудня',12,18],eve:['Вечер',18,22],late:['Поздняя ночь',22,6]};
+const precise={pf1:'Почти 09:00',pf2:'07:22',pf3:'08:00',pf4:'Около 09:00',jb1:'15:07',jb6:'23:00',ou4:'Около 20:30',ou5:'Около 23:10',ou6:'После 23:45',ou7:'Около 00:00'};
+const clockName=e=>precise[e.id]||bands[e.slot][0];
+function fits(e,h){
+ const band=bands[e.slot];
+ if(!band)return +e.slot===h;
+ const [,a,b]=band;
+ return a<b?h>=a&&h<b:h>=a||h<b;
+}
+const isDay=e=>bands[e.slot]?['light','pm','am'].includes(e.slot):+e.slot>=6&&+e.slot<18;
+const filmOf=id=>films.find(f=>f.id===id);
+const eventOf=id=>events.find(e=>e.id===id);
+const srcName=(f,i)=>f.id==='ou'?i?'Анализ Дэвида Бордуэлла':'Расшифровка':f.id==='he'?i?'Сценарий':'Расшифровка':i?'Расшифровка':'Сценарий';
+const outLink=(f,i)=>'<a target="_blank" rel="noopener noreferrer" href="'+f.links[i]+'">'+srcName(f,+i)+' ↗</a>';
+const state={h:8,mode:'hour',film:'*',exact:false,stat:'pct',sel:'pf1',hero:1,clue:1};
+const listFilms=()=>events.filter(e=>state.film==='*'||e.film===state.film);
+const rowsFor=()=>listFilms().filter(e=>(!state.exact||precise[e.id])&&(state.mode==='all'||(state.mode==='hour'?fits(e,state.h):isDay(e)===(state.mode==='day')))).sort((a,b)=> {
+ const rank=e=>precise[e.id]?+e.slot*60+(Number(precise[e.id].slice(-2))||0):2000+(bands[e.slot][1]+24-bands[e.slot][2])%24;
+ return rank(a)-rank(b);
+});
+const filmOptions='<option value="*">Все 10 фильмов</option>'+films.map(f=>'<option value="'+f.id+'">'+f.title+'</option>').join('');
+$('movie').innerHTML=$('compareFilm').innerHTML=filmOptions;
+const hLabel=h=>h<6||h>=22?'Ночь':h<12?'Утро':h<18?'День':'Вечер';
+$('ticks').innerHTML=seq(24,i=>'<i style="left:'+i*100/23+'%" class="'+(i%3===0||i===23?'major':'')+'"></i>');
+$('tickLabels').innerHTML=seq(24,i=>i%3===0||i===23?'<span data-tick="'+i+'" style="left:'+i*100/23+'%">'+pad(i)+'</span>':'');
+function pressed(group,key,val){document.querySelectorAll(group).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===val)))}
+function renderClock(){
+ const {mode,h}=state;
+ const info={hour:[pad(h)+':00',hLabel(h),'С '+pad(h)+':00 до '+pad(h)+':59'],day:['06–18','День','Весь светлый интервал'],night:['18–06','Ночь','Весь тёмный интервал'],all:['24 ч','Всё кино','От полуночи до полуночи']}[mode];
+ $('timeofday').textContent=info[0];$('period').textContent=info[1];$('timehint').textContent=info[2];
+ $('slider').value=h;$('slider').setAttribute('aria-valuetext',pad(h)+':00, '+hLabel(h)+'. '+info[2]);
+ $('ticks').querySelectorAll('i').forEach((q,i)=>q.classList.toggle('on',mode==='hour'?h===i:mode==='all'||((i>=6&&i<18)===(mode==='day'))));
+ document.querySelectorAll('[data-tick]').forEach(q=>q.classList.toggle('on',h===+q.dataset.tick));
+ pressed('[data-mode]','mode',mode);paint(h)
+}
+const navBtns=(attr,idx,n)=>'<div class="switchers"><button data-'+attr+'="-1" aria-label="Предыдущий эпизод" '+(n<2?'disabled':'')+'>←</button><span>'+pad(idx+1)+' / '+pad(n)+'</span><button data-'+attr+'="1" aria-label="Следующий эпизод" '+(n<2?'disabled':'')+'>→</button></div>';
+const rangeLabel=()=>({hour:pad(state.h)+':00–'+pad(state.h)+':59',day:'День · 06:00–18:00',night:'Ночь · 18:00–06:00',all:'Все 24 часа'})[state.mode];
+function renderFocus(keep=false){
+ const rows=rowsFor();
+ $('count').textContent=pad(rows.length);
+ $('rangeinfo').textContent=rangeLabel()+'  /  '+(state.film==='*'?'Все фильмы':filmOf(state.film).title)+'  /  Подходит эпизодов — '+rows.length;
+ $('exact').checked=state.exact;
+ if(!rows.length){
+   $('focus').innerHTML='<div class="empty"><h3>На этот час ничего не найдено</h3><p>В подборке нет эпизодов, подходящих под эти условия.</p><button class="inline" data-reset>Показать все часы выбранного фильма →</button></div>';return;
+ }
+ if(!keep||!rows.some(e=>e.id===state.sel))state.sel=rows[0].id;
+ $('focus').innerHTML='<article class="scene" id="current"></article><div class="queue"><div class="scrollset" id="scrollset" aria-label="Список эпизодов">'+rows.map(e=>'<button class="q" data-select="'+e.id+'"><span class="qt">'+clockName(e)+'</span><span><b>'+e.name+'</b><span class="qfilm">'+filmOf(e.film).title+'</span></span></button>').join('')+'</div><div id="qnav">'+navBtns('step',rows.findIndex(e=>e.id===state.sel),rows.length)+'</div></div>';
+ showScene(state.sel);
+}
+function showScene(id){
+ const rows=rowsFor(),n=rows.findIndex(e=>e.id===id);
+ if(n<0)return;
+ const e=rows[n],f=filmOf(e.film);state.sel=id;
+ $('current').innerHTML='<div class="topline"><div class="clocktag">'+icon(isDay(e)?'sun':'moon')+clockName(e)+'</div><div class="kind">'+acts[e.act]+'</div></div><div class="pic">'+f.title+' · '+f.year+'</div><h3>'+e.name+'</h3><div class="who">'+e.who+'</div><p class="text">'+e.body+'</p>'+(id==='pf1'||id==='pf6'?'<button class="inline" data-cake>Вся история завтрака ↗</button>':'<button class="inline" data-linkclue="'+f.id+'">Что здесь с макгаффином? ↓</button>')+'<div class="proof">'+e.proof+' '+outLink(f,e.src)+'</div>';
+ pressed('[data-select]','select',id);
+ $('qnav').querySelector('span').textContent=pad(n+1)+' / '+pad(rows.length);
+ const list=$('scrollset'),btn=list.querySelector('[aria-pressed=true]');
+ const r=btn.getBoundingClientRect(),area=list.getBoundingClientRect();
+ if(r.top<area.top||r.bottom>area.bottom)list.scrollTop+=r.top-area.top-(area.height-r.height)/2;
+}
+function changeTime(mode,h){
+ state.mode=mode;state.h=h;renderClock();renderFocus()
+}
+function syncFilm(){for(const p of ['movie','compareFilm'])$(p).value=state.film}
+function setFilm(id){
+ state.film=id;syncFilm();
+ if(id!=='*'){state.hero=state.clue=films.findIndex(f=>f.id===id);renderPair();renderClue()}
+ if(!rowsFor().length){state.exact=false;state.mode='all';renderClock()}
+ renderFocus();renderChart();
+}
+$('slider').addEventListener('input',e=>changeTime('hour',Number(e.target.value)));
+$('slider').addEventListener('change',e=>{if(state.mode!=='hour')changeTime('hour',Number(e.target.value))});
+$('slider').addEventListener('click',e=>{if(state.mode!=='hour')changeTime('hour',Number(e.target.value))});
+$('exact').addEventListener('change',e=>{state.exact=e.target.checked;renderFocus()});
+for(const p of ['movie','compareFilm'])$(p).addEventListener('change',e=>setFilm(e.target.value));
+function renderChart(){
+ const list=listFilms(),day=list.filter(isDay),night=list.filter(e=>!isDay(e));
+ const vals=Object.keys(acts).map(key=>({key,d:day.filter(e=>e.act===key).length,n:night.filter(e=>e.act===key).length}));
+ const pc=(a,b)=>b?Math.round(a/b*100):0, both=state.stat==='num';
+ const max=both?Math.max(...vals.flatMap(a=>[a.d,a.n]),1):1;
+ const most=vals.slice().sort((a,b)=>Math.abs(b.d/day.length-b.n/night.length)-Math.abs(a.d/day.length-a.n/night.length))[0];
+ const order=most.d/day.length>=most.n/night.length;
+ const hi=order?most.d:most.n,lo=order?most.n:most.d,hiN=order?day.length:night.length,loN=order?night.length:day.length;
+ $('analysis').textContent=(state.film==='*'?'Во всей подборке':'В фильме «'+filmOf(state.film).title+'»')+' самый заметный разрыв в категории «'+acts[most.key]+'». '+(order?'Днём ':'Ночью ')+hi+' из '+hiN+' ('+pc(hi,hiN)+'%), '+(order?'ночью ':'днём ')+lo+' из '+loN+' ('+pc(lo,loN)+'%).';
+ $('barsHead').innerHTML='<span>'+icon('sun')+'День · '+day.length+'</span><small>'+(both?'Сцен':'Доля, %')+'</small><span>'+icon('moon')+'Ночь · '+night.length+'</span>';
+ function bar(v,total){
+  const value=both?v:pc(v,total)+'%',w=100*(both?v/max:v/total);
+  return '<span class="barline"><span class="statnum">'+value+'</span><i><em style="width:'+w+'%"></em></i></span>'
+ }
+ $('bars').innerHTML=vals.map(a=>'<button data-act="'+a.key+'" class="barsrow" title="Показать эпизоды" aria-label="'+acts[a.key]+'. Днём '+a.d+' из '+day.length+', ночью '+a.n+' из '+night.length+'. Открыть эпизоды" '+(!a.d&&!a.n?'disabled':'')+'>'+bar(a.d,day.length)+'<b>'+acts[a.key]+'</b>'+bar(a.n,night.length)+'</button>').join('');
+ pressed('[data-stat]','stat',state.stat)
+}
+function renderPair(){
+ const f=films[state.hero];
+ $('person').textContent=f.person;
+ $('personpos').textContent=pad(state.hero+1)+' / 10';
+ $('pair').innerHTML=[f.day,f.night].map((k,i)=>{const e=eventOf(k);return '<button data-jump="'+k+'" class="paircard"><span class="pairtitle"><span>'+icon(i?'moon':'sun')+' '+clockName(e)+'</span> ↗</span><strong>'+e.name+'</strong><span>'+e.body+'</span></button>'}).join('');
+ $('duotext').textContent='«'+f.title+'». '+f.duo
+}
+$('prev').onclick=()=>{state.hero=(state.hero+9)%10;renderPair()};
+$('next').onclick=()=>{state.hero=(state.hero+1)%10;renderPair()};
+$('filmList').innerHTML=films.map(f=>'<button class="filmchoice" data-film="'+f.id+'"><small>'+f.year+'</small><span>'+f.title+'</span><span>↗</span></button>').join('');
+function renderClue(){
+ const f=films[state.clue];
+ pressed('[data-film]','film',f.id);
+ $('clue').innerHTML='<div class="objectart"><span class="seq">'+pad(state.clue+1)+' / 10</span>'+art(f.icon)+'</div><div class="resulthead"><span class="pic">'+f.title+'</span><span class="badge">Макгаффин? '+f.verdict+'</span></div><h3>'+f.item+'</h3><p>'+f.plot+'</p><p class="why">'+f.reason+'</p><div class="cluefoot"><button data-see="'+f.id+'" class="inline">Все эпизоды фильма ↑</button>'+(f.icon==='sword'?'<button data-film="'+(f.id==='k1'?'k2':'k1')+'" class="inline">Меч в '+(f.id==='k1'?'части 2':'части 1')+' →</button>':'')+'</div>';
+ const el=$('filmList'),sel=el.querySelector('[aria-pressed=true]');if(el.scrollWidth>el.clientWidth)el.scrollLeft+=sel.getBoundingClientRect().left-el.getBoundingClientRect().left-(el.clientWidth-sel.clientWidth)/2;
+}
+function point(id){$(id).scrollIntoView({block:'start'})}
+const dlg=$('dialog');
+function openBox(content){$('dialogBody').innerHTML=content;dlg.showModal();dlg.scrollTop=0}
+$('close').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+function cake(){
+ const f=filmOf('pf');
+ openBox(breakfast+'<div class="chapter">Криминальное чтиво · 1994</div><h3 id="dialogTitle">Фабьен. И ещё кусок пирога.</h3><p><b>Почти девять утра.</b> Фабьен рассказывает Бутчу, что закажет черничные оладьи с кленовым сиропом, яйца, пять сосисок, апельсиновый сок и чёрный кофе. На десерт — черничный пирог.</p><p><b>После завтрака.</b> Бутч успел съездить за часами, попасть в ломбард и раздобыть чоппер. Увидев Фабьен в слезах, он вспоминает, что она хотела на завтрак.</p><p>И вот что обидно. <b>Черничных не было.</b> Фабьен пришлось взять оладьи на пахте.</p><p>Утром оладьи помогают ей представить обычный день. Потом Бутч одним вопросом пытается вернуть им обоим этот день.</p><button class="inline" data-jump="pf1">Утренний разговор ↗</button><br><button class="inline" data-jump="pf6">Возвращение Бутча ↗</button><p class="proof">'+outLink(f,0)+' · '+outLink(f,1)+'</p>')
+}
+function actDialog(act){
+ const list=listFilms().filter(e=>e.act===act);
+ openBox('<div class="chapter">'+(state.film==='*'?'Все фильмы':filmOf(state.film).title)+'</div><h3 id="dialogTitle">'+acts[act]+'</h3><div class="poplist">'+[true,false].map(light=>list.filter(e=>isDay(e)===light).map(e=>'<button data-jump="'+e.id+'">'+e.name+' ↗<small>'+clockName(e)+' · '+e.who+' · '+filmOf(e.film).title+'</small></button>').join('')).join('')+'</div>')
+}
+function jump(id){
+ if(dlg.open)dlg.close();
+ const e=eventOf(id);state.film=e.film;state.exact=false;state.sel=id;syncFilm();
+ state.hero=state.clue=films.findIndex(f=>f.id===e.film);
+ state.mode=precise[e.id]?'hour':isDay(e)?'day':'night';
+ state.h=precise[e.id]?Number(e.slot):({am:9,light:13,pm:15,dark:22,eve:19,late:0})[e.slot];
+ renderClock();renderFocus(true);renderPair();renderChart();renderClue();point('scenes')
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');if(!b)return;const a=b.dataset;
+ if(a.mode)changeTime(a.mode,({hour:state.h,day:13,night:23,all:state.h})[a.mode]);
+ if(a.select)showScene(a.select);
+ if(a.step){const l=rowsFor();showScene(l[(l.findIndex(e=>e.id===state.sel)+l.length+Number(a.step))%l.length].id)}
+ if(a.stat){state.stat=a.stat;renderChart()}
+ if(a.film){state.clue=films.findIndex(f=>f.id===a.film);renderClue()}
+ if(a.linkclue){state.clue=films.findIndex(f=>f.id===a.linkclue);renderClue();point('things')}
+ if(a.see){state.exact=false;state.mode='all';renderClock();setFilm(a.see);point('scenes')}
+ if(a.act)actDialog(a.act);
+ if(a.jump)jump(a.jump);
+ if('cake' in a)cake();
+ if('reset' in a){state.exact=false;changeTime('all',state.h)}
+});
+$('sources').innerHTML=films.map(f=>'<li><b>'+f.title+'</b> ('+f.year+') · '+f.links.map((l,i)=>outLink(f,i)).join(' · ')+'</li>').join('');
+const csv=[['id','film','year','character','action','episode','description','day_night','time_label','matching_hours','has_clock','evidence','source','candidate','verdict'],...events.map(e=>{
+ const f=filmOf(e.film);return [e.id,f.title,f.year,e.who,acts[e.act],e.name,e.body,isDay(e)?'День':'Ночь',clockName(e),Array.from({length:24},(_,h)=>h).filter(h=>fits(e,h)).map(pad).join(' '),Number(!!precise[e.id]),e.proof,f.links[e.src],f.item,f.verdict]
+})].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+$('download').href='data:text/csv;charset=utf-8,'+encodeURIComponent('\uFEFF'+csv);
+function method(){if(location.hash==='#method')$('method').open=true}
+$('how').onclick=$('definition').onclick=()=>{$('method').open=true};
+window.addEventListener('hashchange',method);
+syncFilm();renderClock();renderFocus(true);renderChart();renderPair();renderClue();method();
+
+</script></body></html>
